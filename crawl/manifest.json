@@ -1,0 +1,62 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "72b74a22be661beaf98ffb0c3af89f6d24ec0c21",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-28T20:21:27.491Z",
+  "command": "suite-builder build evinced.com",
+  "templates": "crawl/evinced.com.templates.json",
+  "crawl": "crawl/evinced.com.crawl.json",
+  "crawlFileSaved": "2026-12-28T20:21:25.337Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "02d0fa99e3952aca",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ],
+  "flags": {},
+  "flagsBy": "1.39.0",
+  "flagsVersion": 1,
+  "crawlSha256": "e8efe3e888e5ad503e8fcf654c373984424057acf11d8133bec2f8f814554938",
+  "yoursHashes": {
+    "CHANGES.md": "adec1efb0843e9bac1b44a811ef2aa92108abaab870d2238851846b2686948f2",
+    "KNOWN-DEFECTS.md": "7991fbef55b453871934e82e0822bb280dedb4952b9200feb1f63662e166903b",
+    "environments.json": "ff2c5510effccbe554968e35031edcd4dcffcd4f625f3922297cd24156b4c859",
+    "jira-loop/jira.properties": "322fbe47e0c0d894ece7cdafc24f258f3b7d8231fcaea4cf10b4fc320faec93f",
+    "roles.json": "9e6e5583b4eeb9e6cac930ff78bcf473301b116ff6092cade0bcf8ed9f8108e7",
+    "src/test/java/com/evinced/tests/cases/SmokeTest.java": "a433a9ed192a581d041c73540206accab5ec9d609abc0ec96559f35d602708b2",
+    "src/test/resources/data/README.md": "c7d10d38b88985e2bbe71af85444bcbd4cf14129947e843efd2ca6609fa79db2",
+    "src/test/resources/data/example-accounts.csv": "cd16bd1e71ab03af6a3532ac3dba8447f14c395d54395953d462e18c53221571",
+    "src/test/resources/suite.properties": "af031b991783b85ddaf451337081b0e19cb861c0fec2f36e47969bfaf1bd653a"
+  }
+}

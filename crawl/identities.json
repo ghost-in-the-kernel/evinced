@@ -1,0 +1,526 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/site-map",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "SiteMapPage",
+      "patterns": [
+        "/site-map"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/how-it-fits-together",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsHowItFitsPage",
+      "patterns": [
+        "/products/how-it-fits-together"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/find-more-bugs",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "FindMoreBugsPage",
+      "patterns": [
+        "/find-more-bugs"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/get-organized",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "GetOrganizedPage",
+      "patterns": [
+        "/get-organized"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/stay-in-control",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "StayInControlPage",
+      "patterns": [
+        "/stay-in-control"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/easy-integration",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "EasyIntegrationPage",
+      "patterns": [
+        "/easy-integration"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/videos",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "VideosPage",
+      "patterns": [
+        "/videos"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/learn",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "LearnPage",
+      "patterns": [
+        "/learn"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/blog",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "BlogPage",
+      "patterns": [
+        "/blog"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/about",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "AboutPage",
+      "patterns": [
+        "/about"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/technology",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "TechnologyPage",
+      "patterns": [
+        "/technology"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/careers",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "CareersPage",
+      "patterns": [
+        "/careers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/testimonials",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "TestimonialsPage",
+      "patterns": [
+        "/testimonials"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/privacy-policy",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "PrivacyPolicyPage",
+      "patterns": [
+        "/privacy-policy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/terms-of-use",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "TermsOfUsePage",
+      "patterns": [
+        "/terms-of-use"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/oss-disclosure",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "OssDisclosurePage",
+      "patterns": [
+        "/oss-disclosure"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/mcp-tools",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsMcpToolsPage",
+      "patterns": [
+        "/products/mcp-tools"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/chatbot",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsChatbotPage",
+      "patterns": [
+        "/products/chatbot"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/flow-analyzer-for-web",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsFlowAnalyzerPage",
+      "patterns": [
+        "/products/flow-analyzer-for-web"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/flow-analyzer-for-mobile",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsFlowAnalyzer2Page",
+      "patterns": [
+        "/products/flow-analyzer-for-mobile"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/auto-test-sdks",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsAutoTestSdksPage",
+      "patterns": [
+        "/products/auto-test-sdks"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/design-assistant",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsDesignAssistantPage",
+      "patterns": [
+        "/products/design-assistant"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/unit-tester",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsUnitTesterPage",
+      "patterns": [
+        "/products/unit-tester"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/site-scanner",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsSiteScannerPage",
+      "patterns": [
+        "/products/site-scanner"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/debugger",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsDebuggerPage",
+      "patterns": [
+        "/products/debugger"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/ai/*",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "AiPage",
+      "patterns": [
+        "/ai/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/blog/*",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "BlogPostPage",
+      "patterns": [
+        "/blog/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/videos/*",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "VideoPage",
+      "patterns": [
+        "/videos/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsFlowAnalyzer3Page",
+      "patterns": [
+        "/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/site-scanner/trial-signup",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsSiteScannerTrialPage",
+      "patterns": [
+        "/products/site-scanner/trial-signup"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/*/*",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsVideoTrainingPage",
+      "patterns": [
+        "/products/*/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsFlowAnalyzer4Page",
+      "patterns": [
+        "/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/learn-eula",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "LearnEulaPage",
+      "patterns": [
+        "/learn-eula"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsFlowAnalyzer5Page",
+      "patterns": [
+        "/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/site-scanner/product-documentation",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsSiteScannerProductPage",
+      "patterns": [
+        "/products/site-scanner/product-documentation"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/flow-analyzer-for-web/product-documentation",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsFlowAnalyzer6Page",
+      "patterns": [
+        "/products/flow-analyzer-for-web/product-documentation"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/flow-analyzer-for-mobile/product-documentation",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsFlowAnalyzer7Page",
+      "patterns": [
+        "/products/flow-analyzer-for-mobile/product-documentation"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/products/debugger/product-documentation",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "ProductsDebuggerProductDocumentationPage",
+      "patterns": [
+        "/products/debugger/product-documentation"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    },
+    {
+      "id": "type:/careers/digital-accessibility-auditor",
+      "kind": "page-type",
+      "introducedAt": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6",
+      "cls": "CareersDigitalAccessibilityAuditorPage",
+      "patterns": [
+        "/careers/digital-accessibility-auditor"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "02d0fa99e3952aca18066815b4757cb04fcb08a9ecf4833e97191c8fc1ffc1c6"
+      }
+    }
+  ]
+}

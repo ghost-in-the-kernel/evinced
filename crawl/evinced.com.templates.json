@@ -1,0 +1,4883 @@
+{
+  "tool": "suite-builder",
+  "kind": "templates",
+  "version": 2,
+  "startUrl": "https://evinced.com/",
+  "origin": "https://evinced.com",
+  "pagesRead": 63,
+  "menu": [
+    {
+      "to": "https://evinced.com/find-more-bugs",
+      "href": "/find-more-bugs",
+      "text": "Find More Bugs",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "find-more-bugs"
+    },
+    {
+      "to": "https://evinced.com/get-organized",
+      "href": "/get-organized",
+      "text": "Get Organized",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "get-organized"
+    },
+    {
+      "to": "https://evinced.com/stay-in-control",
+      "href": "/stay-in-control",
+      "text": "Stay In Control",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "stay-in-control"
+    },
+    {
+      "to": "https://evinced.com/easy-integration",
+      "href": "/easy-integration",
+      "text": "Easy Integration",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "easy-integration"
+    },
+    {
+      "to": "https://evinced.com/products/mcp-tools",
+      "href": "/products/mcp-tools",
+      "text": "MCP Tools",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "products-mcp-tools"
+    },
+    {
+      "to": "https://evinced.com/products/chatbot",
+      "href": "/products/chatbot",
+      "text": "Chatbot",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "products-chatbot"
+    },
+    {
+      "to": "https://evinced.com/products/flow-analyzer-for-web",
+      "href": "/products/flow-analyzer-for-web",
+      "text": "Web Flow Analyzer",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "products-flow-analyzer"
+    },
+    {
+      "to": "https://evinced.com/products/flow-analyzer-for-mobile",
+      "href": "/products/flow-analyzer-for-mobile",
+      "text": "Mobile Flow Analyzer",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "products-flow-analyzer2"
+    },
+    {
+      "to": "https://evinced.com/products/auto-test-sdks",
+      "href": "/products/auto-test-sdks",
+      "text": "Automation SDKs",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "products-auto-test-sdks"
+    },
+    {
+      "to": "https://evinced.com/products/design-assistant",
+      "href": "/products/design-assistant",
+      "text": "Design Assistant",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "products-design-assistant"
+    },
+    {
+      "to": "https://evinced.com/products/unit-tester",
+      "href": "/products/unit-tester",
+      "text": "Unit Tester",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "products-unit-tester"
+    },
+    {
+      "to": "https://evinced.com/products/site-scanner",
+      "href": "/products/site-scanner",
+      "text": "Site Scanner",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "products-site-scanner"
+    },
+    {
+      "to": "https://evinced.com/products/debugger",
+      "href": "/products/debugger",
+      "text": "Debugger",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "products-debugger"
+    },
+    {
+      "to": "https://evinced.com/videos",
+      "href": "/videos",
+      "text": "Videos",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "videos"
+    },
+    {
+      "to": "https://evinced.com/learn",
+      "href": "/learn",
+      "text": "Learn",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "learn"
+    },
+    {
+      "to": "https://evinced.com/blog",
+      "href": "/blog",
+      "spellings": [
+        "https://evinced.com/blog"
+      ],
+      "text": "Blog",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "blog"
+    },
+    {
+      "to": "https://evinced.com/about",
+      "href": "/about",
+      "text": "About",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "about"
+    },
+    {
+      "to": "https://evinced.com/technology",
+      "href": "/technology",
+      "text": "Technology",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "technology"
+    },
+    {
+      "to": "https://evinced.com/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "careers"
+    },
+    {
+      "to": "https://evinced.com/testimonials",
+      "href": "/testimonials",
+      "text": "Testimonials",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "testimonials"
+    },
+    {
+      "to": "https://evinced.com/ai/overview",
+      "href": "/ai/overview",
+      "text": "AI Overview",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "ai"
+    },
+    {
+      "to": "https://evinced.com/ai/detection",
+      "href": "/ai/detection",
+      "text": "AI for Detection",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "ai"
+    },
+    {
+      "to": "https://evinced.com/ai/remediation",
+      "href": "/ai/remediation",
+      "text": "AI for Remediation",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "ai"
+    },
+    {
+      "to": "https://evinced.com/ai/monitoring",
+      "href": "/ai/monitoring",
+      "text": "AI for Monitoring",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "ai"
+    },
+    {
+      "to": "https://evinced.com/ai/enterprises",
+      "href": "/ai/enterprises",
+      "text": "AI for Enterprises",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "ai"
+    },
+    {
+      "to": "https://evinced.com/privacy-policy",
+      "href": "/privacy-policy",
+      "text": "Privacy",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "privacy-policy"
+    },
+    {
+      "to": "https://evinced.com/terms-of-use",
+      "href": "/terms-of-use",
+      "text": "Terms of Use",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "terms-of-use"
+    },
+    {
+      "to": "https://evinced.com/oss-disclosure",
+      "href": "/oss-disclosure",
+      "text": "OSS Disclosure",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "oss-disclosure"
+    },
+    {
+      "to": "https://evinced.com/site-map",
+      "href": "/site-map",
+      "text": "Sitemap",
+      "region": "footer",
+      "seenOn": "https://evinced.com/",
+      "template": "site-map"
+    },
+    {
+      "to": "https://evinced.com/",
+      "href": "/",
+      "text": "Evinced, Inc.",
+      "region": "header",
+      "seenOn": "https://evinced.com/site-map",
+      "template": "home"
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "name": "HomePage",
+      "urlPatterns": [
+        "/"
+      ],
+      "pages": [
+        "https://evinced.com/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Evinced",
+      "sharedHeadings": [
+        "AI for accessibility",
+        "Find More Bugs",
+        "AI that sees better",
+        "Get Organized",
+        "AI that organizes",
+        "Stay In Control",
+        "AI that compares",
+        "Easy Integration",
+        "AI that's easy to install",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//section[@aria-label='Login or Get started']//button[@data-testid='tf-v1-popup']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='Welcome to Evinced']//button[@data-testid='tf-v1-popup']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/"
+        }
+      ],
+      "why": {
+        "rule": "start-page",
+        "says": "the start page: always a page type of its own, since every test starts there"
+      }
+    },
+    {
+      "id": "site-map",
+      "name": "SiteMapPage",
+      "urlPatterns": [
+        "/site-map"
+      ],
+      "pages": [
+        "https://evinced.com/site-map"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Evinced, Inc. - Site Map",
+      "sharedHeadings": [
+        "Site Map"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "products-video-training",
+          "count": 2,
+          "example": {
+            "from": "https://evinced.com/site-map",
+            "to": "https://evinced.com/products/flow-analyzer-for-web/video-training",
+            "href": "/products/flow-analyzer-for-web/video-training",
+            "text": "Video Training"
+          }
+        },
+        {
+          "template": "products-how-it-fits",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/site-map",
+            "to": "https://evinced.com/products/how-it-fits-together",
+            "href": "/products/how-it-fits-together",
+            "text": "How it all fits together"
+          }
+        },
+        {
+          "template": "products-flow-analyzer3",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/site-map",
+            "to": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide",
+            "href": "/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide",
+            "text": "Android Connection Guide"
+          }
+        },
+        {
+          "template": "products-site-scanner-trial",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/site-map",
+            "to": "https://evinced.com/products/site-scanner/trial-signup",
+            "href": "/products/site-scanner/trial-signup",
+            "text": "Trial Signup"
+          }
+        },
+        {
+          "template": "products-flow-analyzer4",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/site-map",
+            "to": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide",
+            "href": "/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide",
+            "text": "iOS Connection Guide"
+          }
+        },
+        {
+          "template": "learn-eula",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/site-map",
+            "to": "https://evinced.com/learn-eula",
+            "href": "/learn-eula",
+            "text": "Learn Eula"
+          }
+        },
+        {
+          "template": "products-flow-analyzer5",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/site-map",
+            "to": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup",
+            "href": "/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup",
+            "text": "Overview and Setup"
+          }
+        },
+        {
+          "template": "products-site-scanner-product",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/site-map",
+            "to": "https://evinced.com/products/site-scanner/product-documentation",
+            "href": "/products/site-scanner/product-documentation",
+            "text": "Product Documentation"
+          }
+        },
+        {
+          "template": "products-flow-analyzer6",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/site-map",
+            "to": "https://evinced.com/products/flow-analyzer-for-web/product-documentation",
+            "href": "/products/flow-analyzer-for-web/product-documentation",
+            "text": "Product Documentation"
+          }
+        },
+        {
+          "template": "products-flow-analyzer7",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/site-map",
+            "to": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation",
+            "href": "/products/flow-analyzer-for-mobile/product-documentation",
+            "text": "Product Documentation"
+          }
+        },
+        {
+          "template": "products-debugger-product-documentation",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/site-map",
+            "to": "https://evinced.com/products/debugger/product-documentation",
+            "href": "/products/debugger/product-documentation",
+            "text": "Dev Dubugger Guide"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/site-map"
+        }
+      ],
+      "why": {
+        "rule": "layout-only",
+        "says": "laid out like /oss-disclosure, but no title or heading says they are one kind of page, and their addresses share no part: each is its own"
+      }
+    },
+    {
+      "id": "products-how-it-fits",
+      "name": "ProductsHowItFitsPage",
+      "urlPatterns": [
+        "/products/how-it-fits-together"
+      ],
+      "pages": [
+        "https://evinced.com/products/how-it-fits-together"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "How it all fits - Evinced, Inc.",
+      "sharedHeadings": [
+        "How it all fits together",
+        "Product",
+        "Design",
+        "Code",
+        "Test",
+        "QA",
+        "Monitor & Audit",
+        "MCP Tools",
+        "Chatbot",
+        "Web Flow Analyzer",
+        "Mobile Flow Analyzer",
+        "Debugger",
+        "Automation SDKs",
+        "Site Scanner",
+        "Design Assistant",
+        "Unit Tester",
+        "Heard enough?"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/how-it-fits-together"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "All"
+          ],
+          "region": "main",
+          "xpath": "//li[@id='tab_R_it6_0']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/how-it-fits-together"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Designer"
+          ],
+          "region": "main",
+          "xpath": "//li[@id='tab_R_it6_1']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/how-it-fits-together"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Developer"
+          ],
+          "region": "main",
+          "xpath": "//li[@id='tab_R_it6_2']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/how-it-fits-together"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "QA Engineer"
+          ],
+          "region": "main",
+          "xpath": "//li[@id='tab_R_it6_3']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/how-it-fits-together"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Accessibility Manager"
+          ],
+          "region": "main",
+          "xpath": "//li[@id='tab_R_it6_4']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/how-it-fits-together"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/how-it-fits-together"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /, shares 66% of its layout and 4% of its headings)"
+      }
+    },
+    {
+      "id": "find-more-bugs",
+      "name": "FindMoreBugsPage",
+      "urlPatterns": [
+        "/find-more-bugs"
+      ],
+      "pages": [
+        "https://evinced.com/find-more-bugs"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Find More Bugs - Evinced, Inc.",
+      "sharedHeadings": [
+        "Find More Bugs",
+        "See more, find more.",
+        "19 times more",
+        "More ways we find more bugs",
+        "DOM Mutations",
+        "User Flows",
+        "Single Page Apps",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/find-more-bugs"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Undeclared controls"
+          ],
+          "region": "main",
+          "xpath": "//li[@id='tab_R_4at6_0']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/find-more-bugs"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Inaccessible controls"
+          ],
+          "region": "main",
+          "xpath": "//li[@id='tab_R_4at6_1']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/find-more-bugs"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Poor contrast"
+          ],
+          "region": "main",
+          "xpath": "//li[@id='tab_R_4at6_2']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/find-more-bugs"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Poor focus indication"
+          ],
+          "region": "main",
+          "xpath": "//li[@id='tab_R_4at6_3']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/find-more-bugs"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get Started"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Get Started']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/find-more-bugs"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/find-more-bugs"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /get-organized, shares 88% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "get-organized",
+      "name": "GetOrganizedPage",
+      "urlPatterns": [
+        "/get-organized"
+      ],
+      "pages": [
+        "https://evinced.com/get-organized"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Get Organized - Evinced, Inc.",
+      "sharedHeadings": [
+        "Get Organized",
+        "Know where to start.",
+        "Components",
+        "More ways to cut the clutter",
+        "Actionable reports",
+        "JIRA Integration",
+        "Component trends",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/get-organized"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get Started"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Get Started']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/get-organized"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/get-organized"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /easy-integration, shares 100% of its layout and 14% of its headings)"
+      }
+    },
+    {
+      "id": "stay-in-control",
+      "name": "StayInControlPage",
+      "urlPatterns": [
+        "/stay-in-control"
+      ],
+      "pages": [
+        "https://evinced.com/stay-in-control"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Stay In Control - Evinced, Inc.",
+      "sharedHeadings": [
+        "Stay In Control",
+        "Know which issues are new.",
+        "Track progress, to make progress.",
+        "More ways to stay in control",
+        "Trends by severity",
+        "Critical issues per page",
+        "Compliance reporting",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/stay-in-control"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get Started"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Get Started']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/stay-in-control"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/stay-in-control"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /get-organized, shares 100% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "easy-integration",
+      "name": "EasyIntegrationPage",
+      "urlPatterns": [
+        "/easy-integration"
+      ],
+      "pages": [
+        "https://evinced.com/easy-integration"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Easy Integration - Evinced, Inc.",
+      "sharedHeadings": [
+        "Easy Integration",
+        "Easier pipeline integration",
+        "167 times easier",
+        "More ways we’re easy",
+        "Write once, test forever",
+        "Powerfully configurable",
+        "Runs where you need it",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/easy-integration"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get Started"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Get Started']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/easy-integration"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/easy-integration"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /get-organized, shares 100% of its layout and 14% of its headings)"
+      }
+    },
+    {
+      "id": "videos",
+      "name": "VideosPage",
+      "urlPatterns": [
+        "/videos"
+      ],
+      "pages": [
+        "https://evinced.com/videos"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Videos and webinars",
+      "sharedHeadings": [
+        "Videos and webinars",
+        "Watch our latest videos and webinars about accessibility, development, and more.",
+        "Evinced Café",
+        "Good Questions from Josh Blue",
+        "Ask A11y",
+        "Customer Conversations",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "video",
+          "count": 4,
+          "example": {
+            "from": "https://evinced.com/videos",
+            "to": "https://evinced.com/videos/PLQcV7uz0oB71lUePIwysjZpYU8oGAWOgt",
+            "href": "/videos/PLQcV7uz0oB71lUePIwysjZpYU8oGAWOgt",
+            "text": "Evinced Café 21 videos Some easy-to-follow, brief conversations about topics in…"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /, shares 72% of its layout and 6% of its headings)"
+      }
+    },
+    {
+      "id": "learn",
+      "name": "LearnPage",
+      "urlPatterns": [
+        "/learn"
+      ],
+      "pages": [
+        "https://evinced.com/learn"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Learn - Evinced, Inc.",
+      "sharedHeadings": [
+        "learn",
+        "The training you need. At the price you want.",
+        "Learn from the best",
+        "Julie Romanowski",
+        "Andrew Kirkpatrick",
+        "James Nurthen",
+        "Becky Gibson",
+        "Natalie Patrice Tucker",
+        "Illai Zeevi",
+        "More reasons",
+        "Continuing Education",
+        "Mobile-ready",
+        "Available anytime",
+        "Ready to learn?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/learn"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /get-organized, shares 57% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "blog",
+      "name": "BlogPage",
+      "urlPatterns": [
+        "/blog"
+      ],
+      "pages": [
+        "https://evinced.com/blog"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Evinced Blog",
+      "sharedHeadings": [
+        "The end of guessing",
+        "Code today for easier accessibility triage tomorrow",
+        "What U.S. executives need to know about EAA enforcement",
+        "2026-Q3 new product and feature updates",
+        "2026-Q2 new product and feature updates",
+        "Accessibility where and when it counts",
+        "Why Evinced",
+        "Products",
+        "Developers",
+        "Company"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 6,
+          "example": {
+            "from": "https://evinced.com/blog",
+            "to": "https://evinced.com/blog/the-end-of-guessing/",
+            "href": "/blog/the-end-of-guessing/",
+            "text": "Read more about The end of guessing Read more"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Get started"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Get started']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/blog"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "More Articles"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='More Articles']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/blog"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /blog/false-negatives-the-hidden-cost-of-accessibility-bugs/, shares 40% of its layout and 29% of its headings)"
+      }
+    },
+    {
+      "id": "about",
+      "name": "AboutPage",
+      "urlPatterns": [
+        "/about"
+      ],
+      "pages": [
+        "https://evinced.com/about"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "About Evinced",
+      "sharedHeadings": [
+        "About Evinced",
+        "Toward absolutely inclusive technology",
+        "Meet Our Team",
+        "We are always looking for great people"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/about"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /careers, shares 84% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "technology",
+      "name": "TechnologyPage",
+      "urlPatterns": [
+        "/technology"
+      ],
+      "pages": [
+        "https://evinced.com/technology"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Technology",
+      "sharedHeadings": [
+        "Our Technology",
+        "A step beyond the usual",
+        "The Challenge",
+        "Accessibility testing has been too difficult",
+        "Why traditional tools are not enough",
+        "Core detection technology",
+        "Actionable analytics",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/technology"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h4[normalize-space()='Why traditional tools are not enough']]/p[2]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/technology"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h4[normalize-space()='Why traditional tools are not enough']]/p[3]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/technology"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "AI-based user interface analysis"
+          ],
+          "region": "main",
+          "xpath": "//button[@id='accordion_1_item_2_toggle']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/technology"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "DOM mutations handled automatically"
+          ],
+          "region": "main",
+          "xpath": "//button[@id='accordion_1_item_1_toggle']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/technology"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Framework independent"
+          ],
+          "region": "main",
+          "xpath": "//button[@id='accordion_1_item_3_toggle']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/technology"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Component analysis"
+          ],
+          "region": "main",
+          "xpath": "//button[@id='accordion_2_item_4_toggle']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/technology"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Unique IDs for each issue"
+          ],
+          "region": "main",
+          "xpath": "//button[@id='accordion_2_item_6_toggle']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/technology"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Issue tracking"
+          ],
+          "region": "main",
+          "xpath": "//button[@id='accordion_2_item_5_toggle']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/technology"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/technology"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /get-organized, shares 76% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "careers",
+      "name": "CareersPage",
+      "urlPatterns": [
+        "/careers"
+      ],
+      "pages": [
+        "https://evinced.com/careers"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Careers",
+      "sharedHeadings": [
+        "Careers",
+        "Join us.",
+        "Open Positions",
+        "Digital Accessibility Auditor",
+        "Don't see a position that fits?"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "careers-digital-accessibility-auditor",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/careers",
+            "to": "https://evinced.com/careers/digital-accessibility-auditor",
+            "href": "/careers/digital-accessibility-auditor",
+            "text": "Apply Here"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/careers"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Apply now for other positions",
+            "Apply Now"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Apply now for other positions']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/careers"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/site-scanner/trial-signup, shares 81% of its layout and 17% of its headings)"
+      }
+    },
+    {
+      "id": "testimonials",
+      "name": "TestimonialsPage",
+      "urlPatterns": [
+        "/testimonials"
+      ],
+      "pages": [
+        "https://evinced.com/testimonials"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Testimonials - Evinced, Inc.",
+      "sharedHeadings": [
+        "What they're saying",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/testimonials"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "ServiceNow",
+            "play video of ServiceNow"
+          ],
+          "region": "main",
+          "xpath": "//button[@title='play video of ServiceNow']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/testimonials"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Capital One",
+            "play video of Capital One"
+          ],
+          "region": "main",
+          "xpath": "//button[@title='play video of Capital One']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/testimonials"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Fanatics",
+            "play video of Fanatics"
+          ],
+          "region": "main",
+          "xpath": "//button[@title='play video of Fanatics']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/testimonials"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/testimonials"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /get-organized, shares 85% of its layout and 11% of its headings)"
+      }
+    },
+    {
+      "id": "privacy-policy",
+      "name": "PrivacyPolicyPage",
+      "urlPatterns": [
+        "/privacy-policy"
+      ],
+      "pages": [
+        "https://evinced.com/privacy-policy"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy Policy - Evinced, Inc.",
+      "sharedHeadings": [
+        "Privacy",
+        "Privacy Policy",
+        "1. The Data We Collect About You",
+        "2. How We Collect Your Personal Data",
+        "3. How We Use Your Personal Data",
+        "4. Sharing Your Personal Data with Third Parties",
+        "5. Minors",
+        "6. International Transfers",
+        "7. Data Security",
+        "8. Data Retention",
+        "9. Your Rights",
+        "10. Accessibility",
+        "11. Contact Details",
+        "12. Changes to this Privacy Policy",
+        "Privacy Notice for California Residents"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/privacy-policy"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /oss-disclosure, shares 76% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "terms-of-use",
+      "name": "TermsOfUsePage",
+      "urlPatterns": [
+        "/terms-of-use"
+      ],
+      "pages": [
+        "https://evinced.com/terms-of-use"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Terms of Use - Evinced, Inc.",
+      "sharedHeadings": [
+        "Terms of Use",
+        "Service Terms",
+        "Binding Agreement",
+        "Terms Acceptance",
+        "Service Access",
+        "The Service",
+        "The License",
+        "Prohibited Usage and Use Restrictions",
+        "Termination of Use of the Service",
+        "Privacy",
+        "Intellectual Property Rights",
+        "Legal use",
+        "Limitation of Liability and Warranty",
+        "Breach and Indemnity",
+        "Modifications of these Terms",
+        "Concessions",
+        "Governing Law and Jurisdiction",
+        "Limitations",
+        "Assignment of Rights",
+        "Complete Terms",
+        "No Legal Relationship",
+        "Contact Us"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/terms-of-use"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /oss-disclosure, shares 81% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "oss-disclosure",
+      "name": "OssDisclosurePage",
+      "urlPatterns": [
+        "/oss-disclosure"
+      ],
+      "pages": [
+        "https://evinced.com/oss-disclosure"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "OSS Disclosure - Evinced, Inc.",
+      "sharedHeadings": [
+        "OSS Disclosure"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/oss-disclosure"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Download Evinced_OSS_discloure_Aug26_updated.pdf (PDF, 6....",
+            "Download Evinced_OSS_discloure_Aug26_updated.pdf"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Download Evinced_OSS_discloure_Aug26_updated.pdf (PDF, 6.47 MB)']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/oss-disclosure"
+        }
+      ],
+      "why": {
+        "rule": "layout-only",
+        "says": "laid out like /site-map, but no title or heading says they are one kind of page, and their addresses share no part: each is its own"
+      }
+    },
+    {
+      "id": "products-mcp-tools",
+      "name": "ProductsMcpToolsPage",
+      "urlPatterns": [
+        "/products/mcp-tools"
+      ],
+      "pages": [
+        "https://evinced.com/products/mcp-tools"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "MCP Tools - Evinced, Inc.",
+      "sharedHeadings": [
+        "MCP Tools",
+        "The MCP power you need, in the place you want.",
+        "AI that’s smart about accessibility",
+        "Works where you do.",
+        "More reasons",
+        "Pattern intelligence built in",
+        "Secure",
+        "Ready for Vibe Coding",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/mcp-tools"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get Started"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='mcp-tools product intro']//div[h2[normalize-space()='MCP Tools']]//button[@data-testid='tf-v1-popup']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/mcp-tools"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/mcp-tools"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/design-assistant, shares 50% of its layout and 21% of its headings)"
+      }
+    },
+    {
+      "id": "products-chatbot",
+      "name": "ProductsChatbotPage",
+      "urlPatterns": [
+        "/products/chatbot"
+      ],
+      "pages": [
+        "https://evinced.com/products/chatbot"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Chatbot - Evinced, Inc.",
+      "sharedHeadings": [
+        "Chatbot",
+        "Your new favorite AI.",
+        "Bye bye, black boxes",
+        "Always on",
+        "Expert, scale thyself",
+        "Works where you do.",
+        "More reasons",
+        "Know what they know",
+        "Reads screenshots, too",
+        "Speaks your language",
+        "And your other language",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/chatbot"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get Started"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='chatbot product intro']//div[h2[normalize-space()='Chatbot']]//button[@data-testid='tf-v1-popup']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/chatbot"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/chatbot"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /get-organized, shares 61% of its layout and 5% of its headings)"
+      }
+    },
+    {
+      "id": "products-flow-analyzer",
+      "name": "ProductsFlowAnalyzerPage",
+      "urlPatterns": [
+        "/products/flow-analyzer-for-web"
+      ],
+      "pages": [
+        "https://evinced.com/products/flow-analyzer-for-web"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Web Flow Analyzer - Evinced, Inc.",
+      "sharedHeadings": [
+        "Web Flow Analyzer",
+        "One journey, one report",
+        "Cut the clutter.",
+        "Our usual magic",
+        "More reasons",
+        "Find more",
+        "Exportable results",
+        "Fix recommendations",
+        "Heard enough?",
+        "Watch training videos"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "products-video-training",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/products/flow-analyzer-for-web",
+            "to": "https://evinced.com/products/flow-analyzer-for-web/video-training",
+            "href": "/products/flow-analyzer-for-web/video-training",
+            "text": "Watch Now"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get Started"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='Product intro']//div[h2[normalize-space()='Web Flow Analyzer']]//button[@data-testid='tf-v1-popup']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Watch Video"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='Product intro']//div[h2[normalize-space()='Web Flow Analyzer']]//button[normalize-space()='Watch Video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/flow-analyzer-for-mobile, shares 54% of its layout and 27% of its headings)"
+      }
+    },
+    {
+      "id": "products-flow-analyzer2",
+      "name": "ProductsFlowAnalyzer2Page",
+      "urlPatterns": [
+        "/products/flow-analyzer-for-mobile"
+      ],
+      "pages": [
+        "https://evinced.com/products/flow-analyzer-for-mobile"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Mobile Flow Analyzer - Evinced, Inc.",
+      "sharedHeadings": [
+        "Mobile Flow Analyzer",
+        "If you can run it, you can test it.",
+        "Know Where to Start",
+        "Annotated reports built in",
+        "More reasons",
+        "Webview support",
+        "Exportable results",
+        "Mobile genius",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get Started"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='Product intro']//div[h2[normalize-space()='Mobile Flow Analyzer']]//button[@data-testid='tf-v1-popup']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Watch Video"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='Product intro']//div[h2[normalize-space()='Mobile Flow Analyzer']]//button[normalize-space()='Watch Video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/flow-analyzer-for-web, shares 54% of its layout and 27% of its headings)"
+      }
+    },
+    {
+      "id": "products-auto-test-sdks",
+      "name": "ProductsAutoTestSdksPage",
+      "urlPatterns": [
+        "/products/auto-test-sdks"
+      ],
+      "pages": [
+        "https://evinced.com/products/auto-test-sdks"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Test Automation SDKs - Evinced, Inc.",
+      "sharedHeadings": [
+        "Test Automation SDKs",
+        "Easy does it.",
+        "Easy to Install",
+        "Installs in seconds. Not weeks.",
+        "Easy to Run",
+        "Write once, test continuously.",
+        "Powerfully configurable",
+        "Know Where to Start",
+        "Our usual magic",
+        "More reasons",
+        "Frameworks",
+        "CI systems",
+        "Continuous mode",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/auto-test-sdks"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get Started"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Get Started']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/auto-test-sdks"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Watch Video"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Watch Video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/auto-test-sdks"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Custom"
+          ],
+          "region": "main",
+          "xpath": "//li[@id='tab_R_kt6_0']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/auto-test-sdks"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Type"
+          ],
+          "region": "main",
+          "xpath": "//li[@id='tab_R_kt6_1']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/auto-test-sdks"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Severity"
+          ],
+          "region": "main",
+          "xpath": "//li[@id='tab_R_kt6_2']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/auto-test-sdks"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/auto-test-sdks"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/site-scanner, shares 71% of its layout and 12% of its headings)"
+      }
+    },
+    {
+      "id": "products-design-assistant",
+      "name": "ProductsDesignAssistantPage",
+      "urlPatterns": [
+        "/products/design-assistant"
+      ],
+      "pages": [
+        "https://evinced.com/products/design-assistant"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Design Assistant - Evinced, Inc.",
+      "sharedHeadings": [
+        "Design Assistant",
+        "Talk a11y to engineers.",
+        "A developer's best friend",
+        "More reasons",
+        "Works per frame",
+        "Customization",
+        "Save time",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//section[@aria-label='Login or Get started']//button[@data-testid='tf-v1-popup']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/design-assistant"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='Product intro']//div[h2[normalize-space()='Design Assistant']]//button[@data-testid='tf-v1-popup']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/design-assistant"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Watch Video"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='Product intro']//div[h2[normalize-space()='Design Assistant']]//button[normalize-space()='Watch Video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/design-assistant"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/design-assistant"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/unit-tester, shares 55% of its layout and 21% of its headings)"
+      }
+    },
+    {
+      "id": "products-unit-tester",
+      "name": "ProductsUnitTesterPage",
+      "urlPatterns": [
+        "/products/unit-tester"
+      ],
+      "pages": [
+        "https://evinced.com/products/unit-tester"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Unit Tester - Evinced, Inc.",
+      "sharedHeadings": [
+        "Unit Tester",
+        "Practically perfect.",
+        "Know how.",
+        "Code that sails through.",
+        "More reasons",
+        "Ready for CI/CD",
+        "Clear path",
+        "Easy peasy",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//section[@aria-label='Login or Get started']//button[@data-testid='tf-v1-popup']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/unit-tester"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='Product intro']//div[h2[normalize-space()='Unit Tester']]//button[@data-testid='tf-v1-popup']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/unit-tester"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Watch Video"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='Product intro']//div[h2[normalize-space()='Unit Tester']]//button[normalize-space()='Watch Video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/unit-tester"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/unit-tester"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/design-assistant, shares 55% of its layout and 21% of its headings)"
+      }
+    },
+    {
+      "id": "products-site-scanner",
+      "name": "ProductsSiteScannerPage",
+      "urlPatterns": [
+        "/products/site-scanner"
+      ],
+      "pages": [
+        "https://evinced.com/products/site-scanner"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Site Scanner - Evinced, Inc.",
+      "sharedHeadings": [
+        "Site Scanner",
+        "A scanner that does more",
+        "The Problem",
+        "Bugs by the thousand",
+        "The Evinced Advantage",
+        "Issues, meet components.",
+        "Know Where to Start",
+        "An automatic plan",
+        "Track Progress",
+        "Compare scans automatically.",
+        "More reasons",
+        "Find more",
+        "Faster",
+        "Powerful",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get Started"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Get Started']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Watch Video"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Watch Video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/auto-test-sdks, shares 71% of its layout and 12% of its headings)"
+      }
+    },
+    {
+      "id": "products-debugger",
+      "name": "ProductsDebuggerPage",
+      "urlPatterns": [
+        "/products/debugger"
+      ],
+      "pages": [
+        "https://evinced.com/products/debugger"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Debugger - Evinced, Inc.",
+      "sharedHeadings": [
+        "Debugger",
+        "Where you want us",
+        "Find More Bugs",
+        "Our usual magic",
+        "More reasons",
+        "Synched to page state",
+        "Smart filter",
+        "Guidance",
+        "Heard enough?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Get Started"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='debugger product intro']//div[h2[normalize-space()='Debugger']]//button[@data-testid='tf-v1-popup']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Watch Video"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='debugger product intro']//div[h2[normalize-space()='Debugger']]//button[normalize-space()='Watch Video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Watch Video"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[div/h2[normalize-space()='Find More Bugs']]//button[normalize-space()='Watch Video']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /, shares 66% of its layout and 12% of its headings)"
+      }
+    },
+    {
+      "id": "ai",
+      "name": "AiPage",
+      "urlPatterns": [
+        "/ai/*"
+      ],
+      "pages": [
+        "https://evinced.com/ai/overview",
+        "https://evinced.com/ai/detection",
+        "https://evinced.com/ai/remediation",
+        "https://evinced.com/ai/monitoring",
+        "https://evinced.com/ai/enterprises"
+      ],
+      "repeated": true,
+      "knownUrls": 5,
+      "titlePattern": null,
+      "sharedHeadings": [],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 5,
+          "seenOn": "https://evinced.com/ai/overview"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 5 pages read look alike (layout 88% the same, headings 0% alike once each page's own name is set aside; none is on every page) and share the address pattern /ai/*; joined by: a listing: nearly the same layout, in one folder pattern (8 comparisons); 2 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 8
+          }
+        ],
+        "apart": 2
+      }
+    },
+    {
+      "id": "blog-post",
+      "name": "BlogPostPage",
+      "urlPatterns": [
+        "/blog/*"
+      ],
+      "pages": [
+        "https://evinced.com/blog/accessibility-where-and-when-it-counts/",
+        "https://evinced.com/blog/2026-q2-new-product-and-feature-updates/",
+        "https://evinced.com/blog/what-u-s-executives-need-to-know-about-eaa-enforcement/",
+        "https://evinced.com/blog/five-things-us-companies-should-know-about-the-eaa/",
+        "https://evinced.com/blog/code-today-for-easier-accessibility-triage-tomorrow/",
+        "https://evinced.com/blog/how-fixing-an-accessibility-bug-can-cost-15000/",
+        "https://evinced.com/blog/the-promise-and-peril-of-prompting/",
+        "https://evinced.com/blog/false-negatives-the-hidden-cost-of-accessibility-bugs/",
+        "https://evinced.com/blog/the-end-of-guessing/",
+        "https://evinced.com/blog/seven-reasons-why-wcag-isnt-enough-for-the-eaa/",
+        "https://evinced.com/blog/the-heart-of-the-problem-with-llms/",
+        "https://evinced.com/blog/what-an-automation-company-learned-from-manual-audits/",
+        "https://evinced.com/blog/2026-q3-new-product-and-feature-updates/",
+        "https://evinced.com/blog/2025-q4-new-product-and-feature-updates/",
+        "https://evinced.com/blog/when-skills-are-not-enough/",
+        "https://evinced.com/blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/"
+      ],
+      "repeated": true,
+      "knownUrls": 16,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Why Evinced",
+        "Developers"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 18,
+          "example": {
+            "from": "https://evinced.com/blog/accessibility-where-and-when-it-counts/",
+            "to": "https://evinced.com/blog/the-heart-of-the-problem-with-llms/",
+            "href": "https://evinced.com/blog/the-heart-of-the-problem-with-llms/",
+            "text": "here"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Get started"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Get started']",
+          "stability": "OK",
+          "pages": 16,
+          "seenOn": "https://evinced.com/blog/accessibility-where-and-when-it-counts/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code to clipboard",
+            "Copy"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='primary']//div[h2[normalize-space()='The problem']]/pre[1]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/blog/code-today-for-easier-accessibility-triage-tomorrow/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code to clipboard",
+            "Copy"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='primary']//div[h2[normalize-space()='The problem']]/pre[2]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/blog/code-today-for-easier-accessibility-triage-tomorrow/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code to clipboard",
+            "Copy"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='primary']//div[h2[normalize-space()='The problem']]/pre[3]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/blog/code-today-for-easier-accessibility-triage-tomorrow/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code to clipboard",
+            "Copy"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='primary']//pre[code/em[normalize-space()='babel.config.js in the site-chrome repo']]//button[@aria-label='Copy code to clipboard']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/blog/code-today-for-easier-accessibility-triage-tomorrow/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code to clipboard",
+            "Copy"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='primary']//div[h2[normalize-space()='The problem']]/pre[5]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/blog/code-today-for-easier-accessibility-triage-tomorrow/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code to clipboard",
+            "Copy"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='primary']//pre[code/em[normalize-space()='package.json of @acme/design-system']]//button[@aria-label='Copy code to clipboard']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/blog/code-today-for-easier-accessibility-triage-tomorrow/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code to clipboard",
+            "Copy"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='primary']//pre[code/em[normalize-space()='evConfig.yaml']]//button[@aria-label='Copy code to clipboard']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/blog/code-today-for-easier-accessibility-triage-tomorrow/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code to clipboard",
+            "Copy"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='primary']//div[h2[normalize-space()='The problem']]/pre[8]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/blog/code-today-for-easier-accessibility-triage-tomorrow/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code to clipboard",
+            "Copy"
+          ],
+          "region": "main",
+          "xpath": "//main[@id='primary']//div[h2[normalize-space()='The problem']]/pre[9]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/blog/code-today-for-easier-accessibility-triage-tomorrow/"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 16 pages read look alike (layout 69% the same, headings 15%) and share the address pattern /blog/*; joined by: the layouts agree, with some headings shared (35 comparisons); the headings agree, with some layout shared (3 comparisons); 82 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 35
+          },
+          {
+            "rule": "headings-agree",
+            "pairs": 3
+          }
+        ],
+        "apart": 82
+      }
+    },
+    {
+      "id": "video",
+      "name": "VideoPage",
+      "urlPatterns": [
+        "/videos/*"
+      ],
+      "pages": [
+        "https://evinced.com/videos/PLQcV7uz0oB72ntzNddHuTCRDoZrWCFxRJ",
+        "https://evinced.com/videos/PLQcV7uz0oB708898m5Iz0gl5oK2ocVEKK",
+        "https://evinced.com/videos/PLQcV7uz0oB71lUePIwysjZpYU8oGAWOgt",
+        "https://evinced.com/videos/PLQcV7uz0oB726GUE7Z88ynMQk6cfeQMdB"
+      ],
+      "repeated": true,
+      "knownUrls": 4,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Audio Description",
+        "Heard enough?"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[normalize-space()='Book a Demo']",
+          "stability": "OK",
+          "pages": 4,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB72ntzNddHuTCRDoZrWCFxRJ"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Verizon and Evinced"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='Verizon and Evinced']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB72ntzNddHuTCRDoZrWCFxRJ"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Capital One and Evinced"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='Capital One and Evinced']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB72ntzNddHuTCRDoZrWCFxRJ"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "ServiceNow and Evinced"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='ServiceNow and Evinced']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB72ntzNddHuTCRDoZrWCFxRJ"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Fanatics and Evinced"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='Fanatics and Evinced']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB72ntzNddHuTCRDoZrWCFxRJ"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Superbet and Evinced"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='Superbet and Evinced']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB72ntzNddHuTCRDoZrWCFxRJ"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book a demo"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Book a demo']",
+          "stability": "OK",
+          "pages": 4,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB72ntzNddHuTCRDoZrWCFxRJ"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "01 -- \"New Desk\""
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='01 -- \"New Desk\"']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB708898m5Iz0gl5oK2ocVEKK"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "02 -- \"Lunch Table\""
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='02 -- \"Lunch Table\"']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB708898m5Iz0gl5oK2ocVEKK"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "03 -- \"Phone Booth\""
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='03 -- \"Phone Booth\"']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB708898m5Iz0gl5oK2ocVEKK"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "04 -- \"Sink Standoff\""
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='04 -- \"Sink Standoff\"']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB708898m5Iz0gl5oK2ocVEKK"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "01 -- Components & Why They Matter"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='01 -- Components & Why They Matter']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB71lUePIwysjZpYU8oGAWOgt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "02 -- Shifting Left, The Easy Way"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='02 -- Shifting Left, The Easy Way']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB71lUePIwysjZpYU8oGAWOgt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "03 -- Something Old, Something New"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='03 -- Something Old, Something New']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB71lUePIwysjZpYU8oGAWOgt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "04 -- Reading vs. Understanding Code"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='04 -- Reading vs. Understanding Code']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB71lUePIwysjZpYU8oGAWOgt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "05 -- It's All About the Flow"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label=\"05 -- It's All About the Flow\"]",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB71lUePIwysjZpYU8oGAWOgt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "06 -- Custom Everything"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='06 -- Custom Everything']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB71lUePIwysjZpYU8oGAWOgt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "View More"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='View More']",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB71lUePIwysjZpYU8oGAWOgt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "01 - Name role value on a switch"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='01 - Name role value on a switch']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB726GUE7Z88ynMQk6cfeQMdB"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "02 - Invisible errors on Web Flow Analyzer"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='02 - Invisible errors on Web Flow Analyzer']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB726GUE7Z88ynMQk6cfeQMdB"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "03 - What’s the best way to give my svgs an accessible la..."
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='03 - What’s the best way to give my svgs an accessible label?']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB726GUE7Z88ynMQk6cfeQMdB"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "04 - Can I specify an an aria-role of “summary” for a div?"
+          ],
+          "region": "main",
+          "xpath": "//div[@aria-label='04 - Can I specify an an aria-role of “summary” for a div?']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB726GUE7Z88ynMQk6cfeQMdB"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "05 - What’s the best practice for making my input field a..."
+          ],
+          "region": "main",
+          "xpath": "(//ul[@id='videos-grid']//div)[34]",
+          "stability": "Fragile",
+          "positional": true,
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB726GUE7Z88ynMQk6cfeQMdB"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "06 - What is the accessible way to code a content object..."
+          ],
+          "region": "main",
+          "xpath": "//ul[@id='videos-grid']//div[div/div/p[normalize-space()='A question from Francesca in Milan.']]/div[1]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/videos/PLQcV7uz0oB726GUE7Z88ynMQk6cfeQMdB"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 4 pages read look alike (layout 98% the same, headings 17%) and share the address pattern /videos/*; joined by: the layouts agree, with some headings shared (5 comparisons); a listing: nearly the same layout, in one folder pattern (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 5
+          },
+          {
+            "rule": "listing-folder",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "products-flow-analyzer3",
+      "name": "ProductsFlowAnalyzer3Page",
+      "urlPatterns": [
+        "/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+      ],
+      "pages": [
+        "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Android Connection Guide - Evinced, Inc.",
+      "sharedHeadings": [
+        "Flow Analyzer for Mobile",
+        "Android Connection Guide",
+        "Overview",
+        "Wired connection summary",
+        "Wireless connection summary",
+        "Connect Wired (via ADB)",
+        "Select Wired (via ADB)",
+        "Set up your environment",
+        "Prepare a physical device for connection through a USB port",
+        "Launch an emulator (Android Virtual Device)",
+        "Connect your device to Mobile Flow Analyzer",
+        "Scan your application",
+        "Connect Wireless",
+        "Scan the QR code to connect a physical device",
+        "Connecting with the IP address",
+        "Set up the Evinced Android app",
+        "Install the Evinced Android app on your device",
+        "Install from Google Play",
+        "Install from Mobile Flow Analyzer on your workstation",
+        "Enable the Evinced app accessibility service",
+        "Install Android Debug Bridge",
+        "Install ADB using Homebrew",
+        "Install ADB using WinGet",
+        "Install ADB with Android Studio",
+        "Install ADB from developer.android.com",
+        "Add platform-tools to your PATH",
+        "Install your Android app on your device",
+        "Need help?"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "products-flow-analyzer5",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide",
+            "to": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup",
+            "href": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup",
+            "text": "Mobile Flow Analyzer User Guide",
+            "newTab": true
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[2]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[4]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[13]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[21]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[27]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[29]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[37]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[41]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[44]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[46]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[55]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[70]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[71]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[73]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[80]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[82]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/debugger/product-documentation, shares 72% of its layout and 3% of its headings)"
+      }
+    },
+    {
+      "id": "products-site-scanner-trial",
+      "name": "ProductsSiteScannerTrialPage",
+      "urlPatterns": [
+        "/products/site-scanner/trial-signup"
+      ],
+      "pages": [
+        "https://evinced.com/products/site-scanner/trial-signup"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Site Scanner trial signup",
+      "sharedHeadings": [
+        "signup",
+        "Site Scanner - Free Trial"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/trial-signup"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /careers, shares 81% of its layout and 17% of its headings)"
+      }
+    },
+    {
+      "id": "products-video-training",
+      "name": "ProductsVideoTrainingPage",
+      "urlPatterns": [
+        "/products/*/*"
+      ],
+      "pages": [
+        "https://evinced.com/products/flow-analyzer-for-web/video-training",
+        "https://evinced.com/products/site-scanner/video-training"
+      ],
+      "repeated": true,
+      "knownUrls": 2,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Need help?"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/video-training"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 2 pages read look alike (layout 100% the same, headings 15%) and share the address pattern /products/*/*; joined by: the layouts agree, with some headings shared (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "products-flow-analyzer4",
+      "name": "ProductsFlowAnalyzer4Page",
+      "urlPatterns": [
+        "/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+      ],
+      "pages": [
+        "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "iOS Connection Guide - Evinced, Inc.",
+      "sharedHeadings": [
+        "Mobile Flow Analyzer",
+        "iOS Connection Guide",
+        "Overview",
+        "Prepare to Connect",
+        "Get an Apple Developer account",
+        "Install Xcode",
+        "Verify Command Line Tools for Xcode",
+        "If using Simulator, install runtime",
+        "Install your app on a Simulator",
+        "I have the Xcode project file",
+        "I have a path to the app file",
+        "If using a real device, set up Apple trust chain",
+        "A, Add your Apple Developer account to Xcode",
+        "B, Connect device to workstation",
+        "C, Enable “Developer Mode” on the device",
+        "D, Create or open an Xcode project that targets the device",
+        "E, Use the project to set up chain of trust to the device",
+        "Common problems",
+        "Insufficient team member permissions",
+        "Connect Mobile Flow Analyzer",
+        "Step 1: Verify Xcode installation",
+        "Common Problems",
+        "Xcode is installed but Mobile Flow Analyzer says it is not",
+        "Step 2: Choose your device type",
+        "Connect Simulator",
+        "Step 3 (Simulator): Choose your device model",
+        "No Simulator listed",
+        "Target Simulator is not in the list",
+        "Step 4 (Simulator): Connecting Simulator",
+        "Connect Real Device",
+        "Step 3 (Real device): Choose your device . . .",
+        "Device not available",
+        "Apple Developer Team ID not available",
+        "All checks out, but device or team ID are not listed",
+        "Step 4 (Real device): Connecting device",
+        "Paid Apple Developer account?",
+        "Free Apple Developer account?",
+        "Set up is not quite right",
+        "Cannot connect after updating Xcode",
+        "Cannot reconnect with a free developer account",
+        "Troubleshooting",
+        "Connection failure",
+        "Clear Xcode derived data by:",
+        "Follow section Prepare to Connect but directly build the WebDriverAgentRunner",
+        "Contact support",
+        "I need to use the same VPN connection as my workstation",
+        "Scan",
+        "Need help?"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[9]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[21]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//li[p/strong[normalize-space()='Windows > Devices & Simulators']]/p[2]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//ol[li/p/strong[normalize-space()='Windows > Devices & Simulators']]/li[3]/p[2]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[24]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[26]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[29]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[31]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[33]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[35]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[38]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[41]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[45]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[50]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[55]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[58]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[59]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//li[strong[normalize-space()='Evinced Mobile Flow Analyzer']]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[71]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[74]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/flow-analyzer-for-mobile/product-documentation/overview-and-setup, shares 70% of its layout and 2% of its headings)"
+      }
+    },
+    {
+      "id": "learn-eula",
+      "name": "LearnEulaPage",
+      "urlPatterns": [
+        "/learn-eula"
+      ],
+      "pages": [
+        "https://evinced.com/learn-eula"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Evinced Learn EULA - Evinced, Inc.",
+      "sharedHeadings": [
+        "Evinced Learn",
+        "Ender User License Agrement",
+        "End User License Agreement",
+        "LMS Content License",
+        "License Restrictions",
+        "Ownership; Retained Rights",
+        "Third-Party Materials",
+        "Privacy",
+        "Export Restrictions",
+        "Feedback; Updates",
+        "Term and Termination",
+        "Disclaimer of Warranty",
+        "Specific Content Accuracy Disclaimer",
+        "No Liability",
+        "Indemnity",
+        "Jurisdiction and Venue",
+        "No Assignment",
+        "Notices",
+        "Severability",
+        "Entire Agreement",
+        "Amendments and Waivers",
+        "Equitable Remedies",
+        "Publicity"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/learn-eula"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /oss-disclosure, shares 89% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "products-flow-analyzer5",
+      "name": "ProductsFlowAnalyzer5Page",
+      "urlPatterns": [
+        "/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+      ],
+      "pages": [
+        "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Mobile Flow Analyzer User Guide - Evinced, Inc.",
+      "sharedHeadings": [
+        "Mobile Flow Analyzer",
+        "User Guide",
+        "Installation",
+        "Platform",
+        "Mobile OS",
+        "Device",
+        "Connection",
+        "Required Tools",
+        "User interface",
+        "Tab list",
+        "Toolbar",
+        "Session dashboard",
+        "Session workspace",
+        "Testing",
+        "Scanning",
+        "Analyzing scan results",
+        "Filtering issues",
+        "Adding issues manually",
+        "Reporting and issue tracking",
+        "Session overview",
+        "Exporting reports",
+        "Sync reports on Evinced Platform",
+        "Issue tracking",
+        "Exporting and sharing",
+        "Connect a mobile device",
+        "Device connection process",
+        "Choose your mobile OS",
+        "iOS connection is a four step process",
+        "Android connection is a three step process",
+        "Optional capabilities",
+        "Evinced Platform",
+        "Ticket management",
+        "Mobile Kit",
+        "Keyboard shortcuts",
+        "Action",
+        "Mac",
+        "Windows",
+        "Need help?"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[7]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[15]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[17]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[19]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[24]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[27]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[30]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[32]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[34]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[36]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[38]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[41]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[47]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[51]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[53]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[56]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[59]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Installation']]/p[65]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/site-scanner/product-documentation, shares 78% of its layout and 2% of its headings)"
+      }
+    },
+    {
+      "id": "products-site-scanner-product",
+      "name": "ProductsSiteScannerProductPage",
+      "urlPatterns": [
+        "/products/site-scanner/product-documentation"
+      ],
+      "pages": [
+        "https://evinced.com/products/site-scanner/product-documentation"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Site Scanner Product Guide - Evinced, Inc.",
+      "sharedHeadings": [
+        "Product Guide",
+        "Site Scanner",
+        "Creating a Property",
+        "Advanced Settings",
+        "Page Mapping Options",
+        "Crawl Mode",
+        "List Mode",
+        "Seeds List",
+        "Scope",
+        "Domain",
+        "Language",
+        "Regex Rules",
+        "Grouping Rules",
+        "Scanning Behind Login",
+        "Form Login",
+        "How to find a CSS Selector",
+        "Save and Crawl",
+        "Scanning",
+        "Interpreting Results",
+        "Scan / Overview",
+        "Pages Impacted by Issue Severity",
+        "Pages Impacted per Issue Type",
+        "Breakdown by Issue Severity",
+        "Distribution of Issue Types",
+        "Breakdown of Critical Issues by Type",
+        "Grouping of Issues into Components",
+        "Suggested Remediation Plan",
+        "Property / Trends",
+        "Total Issues Across Pages",
+        "Breakdown by Severity",
+        "Compare Scans (Beta)",
+        "Breakdown by Issue Status",
+        "Exporting Results",
+        "Pages CSV",
+        "Issues CSV",
+        "Score",
+        "How your score is calculated",
+        "Examples",
+        "Scan",
+        "Pages",
+        "Issues per page",
+        "Customizing your score",
+        "Improving your score",
+        "FAQ",
+        "Where can I view the scores generated from my scans?",
+        "Does the score correlate to the percentage of accessibility?",
+        "Does the number of pages in a scan impact the score?",
+        "What is a good score?",
+        "Need help?"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[2]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//p[strong[normalize-space()='Advanced settings']]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[6]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[7]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[8]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//p[code[normalize-space()='admin.website.com']]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//p[code[normalize-space()='<html>']]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//p[strong[normalize-space()='Exclude Language']]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[14]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//p[code[normalize-space()='www.evinced.com/products?id=1']]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//p[strong[normalize-space()='Add rule']]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//p[strong[normalize-space()='Settings']]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[23]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[24]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[32]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[33]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//p[strong[normalize-space()='Copy > Selector']]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[35]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[38]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[39]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[41]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[43]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[45]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[47]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[49]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[51]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[53]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[55]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//p[strong[normalize-space()='Download CSV']]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Creating a Property']]/p[61]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/site-scanner/product-documentation"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/debugger/product-documentation, shares 79% of its layout and 2% of its headings)"
+      }
+    },
+    {
+      "id": "products-flow-analyzer6",
+      "name": "ProductsFlowAnalyzer6Page",
+      "urlPatterns": [
+        "/products/flow-analyzer-for-web/product-documentation"
+      ],
+      "pages": [
+        "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Web Flow Analyzer User Guide - Evinced, Inc.",
+      "sharedHeadings": [
+        "User Guide",
+        "Web Flow Analyzer",
+        "Introduction",
+        "Overview of the product",
+        "Getting Started",
+        "Install The Extension",
+        "Create Your First Session",
+        "Check The Report And Export The Results",
+        "Features and Functionality",
+        "Session Options",
+        "Resume Your Last Session",
+        "Panel Issue List",
+        "Semi-Automated Tests",
+        "Modals Dialogs",
+        "Structure",
+        "Images",
+        "Focus Sequence",
+        "Adding a Manual Issue",
+        "Export",
+        "Integration With Ticket Management Systems",
+        "Manage Sessions",
+        "Keyboard Shortcut",
+        "Need help?"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Introduction']]/ol[1]/li[2]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Introduction']]/ol[1]/li[3]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Introduction']]/ol[1]/li[7]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Introduction']]/p[4]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Introduction']]/p[6]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Introduction']]/p[10]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Introduction']]/p[11]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Introduction']]/p[13]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Introduction']]/p[15]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Introduction']]/p[17]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Introduction']]/p[23]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Introduction']]/p[28]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-web/product-documentation"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/debugger/product-documentation, shares 82% of its layout and 1% of its headings)"
+      }
+    },
+    {
+      "id": "products-flow-analyzer7",
+      "name": "ProductsFlowAnalyzer7Page",
+      "urlPatterns": [
+        "/products/flow-analyzer-for-mobile/product-documentation"
+      ],
+      "pages": [
+        "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Mobile Flow Analyzer Product Guide",
+      "sharedHeadings": [
+        "Product Guide",
+        "Mobile Flow Analyzer",
+        "Step-by-Step Guides",
+        "Analyzing Mobile Apps",
+        "Connecting to iOS",
+        "Connecting to Android"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "products-flow-analyzer3",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation",
+            "to": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide",
+            "href": "/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide",
+            "text": "Android Connection Guide"
+          }
+        },
+        {
+          "template": "products-flow-analyzer4",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation",
+            "to": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide",
+            "href": "/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide",
+            "text": "iOS Connection Guide"
+          }
+        },
+        {
+          "template": "products-flow-analyzer5",
+          "count": 1,
+          "example": {
+            "from": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation",
+            "to": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup",
+            "href": "/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup",
+            "text": "User Guide"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /careers, shares 87% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "products-debugger-product-documentation",
+      "name": "ProductsDebuggerProductDocumentationPage",
+      "urlPatterns": [
+        "/products/debugger/product-documentation"
+      ],
+      "pages": [
+        "https://evinced.com/products/debugger/product-documentation"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Debugger Guide - Evinced, Inc.",
+      "sharedHeadings": [
+        "Product Guide",
+        "Debugger",
+        "Overview",
+        "Get started",
+        "Install Debugger Chrome extension",
+        "Open Debugger in Chrome DevTools and log in",
+        "Choose full page or component analysis",
+        "Scan a page for accessibility issues",
+        "Check the accessibility of a UI component",
+        "Step 1: Select an element",
+        "Step 2: Select a UI design pattern",
+        "Step 3: Review component issues",
+        "Selecting an element for component analysis",
+        "Simple patterns with one interactive element",
+        "Composite patterns with one keyboard operable element",
+        "Composite patterns with multiple interactive elements",
+        "Non-interactive patterns",
+        "Supported UI design patterns",
+        "Accordion",
+        "Breadcrumb",
+        "Button",
+        "Carousel",
+        "Checkbox",
+        "Combobox",
+        "Data Grid",
+        "Disclosure",
+        "Feed",
+        "Link",
+        "Listbox",
+        "Menu",
+        "Menu Button",
+        "Meter",
+        "Modal Dialog",
+        "Multi-Thumb Slider",
+        "Progress Bar",
+        "Radio Group",
+        "Site Navigation",
+        "Slider",
+        "Spin Button",
+        "Switch",
+        "Table",
+        "Tablist",
+        "Text Input",
+        "Toggle Button",
+        "Need help?"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[5]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[8]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[12]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[15]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[18]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[23]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[26]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger/product-documentation"
+        },
+        {
+          "kind": "button",
+          "words": [],
+          "region": "main",
+          "xpath": "//main[@id='main-content']//div[h2[normalize-space()='Overview']]/p[34]/button",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/products/debugger/product-documentation"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /products/flow-analyzer-for-web/product-documentation, shares 82% of its layout and 1% of its headings)"
+      }
+    },
+    {
+      "id": "careers-digital-accessibility-auditor",
+      "name": "CareersDigitalAccessibilityAuditorPage",
+      "urlPatterns": [
+        "/careers/digital-accessibility-auditor"
+      ],
+      "pages": [
+        "https://evinced.com/careers/digital-accessibility-auditor"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Evinced, Inc. | Digital Accessibility Auditor",
+      "sharedHeadings": [
+        "Digital Accessibility Auditor",
+        "Can't find what you are looking for?"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Book a Demo"
+          ],
+          "region": "header",
+          "xpath": "//button[@data-testid='tf-v1-popup']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://evinced.com/careers/digital-accessibility-auditor"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Apply Now"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Apply Now']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://evinced.com/careers/digital-accessibility-auditor"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /oss-disclosure, shares 80% of its layout and 0% of its headings)"
+      }
+    }
+  ],
+  "skipped": [],
+  "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+  "findings": [
+    {
+      "code": "SITE-33",
+      "severity": "major",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "4 links to other sites lead nowhere: the pages are gone",
+      "where": [
+        {
+          "url": "https://hub.evinced.com/login?referrer=website-login",
+          "says": "answered 404; linked from /, /site-map, /products/how-it-fits-together, /find-more-bugs, /get-organized and 58 more",
+          "link": {
+            "paths": [],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/",
+              "/site-map",
+              "/products/how-it-fits-together",
+              "/find-more-bugs",
+              "/get-organized"
+            ],
+            "more": 58,
+            "why": "broken"
+          },
+          "offSite": true
+        },
+        {
+          "url": "https://www.evinced.com/mcp-tools",
+          "says": "answered 404; linked from /blog, /blog/accessibility-where-and-when-it-counts/, /blog/2026-q2-new-product-and-feature-updates/, /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/five-things-us-companies-should-know-about-the-eaa/ and 12 more",
+          "link": {
+            "paths": [],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/blog",
+              "/blog/accessibility-where-and-when-it-counts/",
+              "/blog/2026-q2-new-product-and-feature-updates/",
+              "/blog/what-u-s-executives-need-to-know-about-eaa-enforcement/",
+              "/blog/five-things-us-companies-should-know-about-the-eaa/"
+            ],
+            "more": 12,
+            "why": "broken"
+          },
+          "offSite": true
+        },
+        {
+          "url": "https://www.evinced.com/chatbot",
+          "says": "answered 404; linked from /blog, /blog/accessibility-where-and-when-it-counts/, /blog/2026-q2-new-product-and-feature-updates/, /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/five-things-us-companies-should-know-about-the-eaa/ and 12 more",
+          "link": {
+            "paths": [],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/blog",
+              "/blog/accessibility-where-and-when-it-counts/",
+              "/blog/2026-q2-new-product-and-feature-updates/",
+              "/blog/what-u-s-executives-need-to-know-about-eaa-enforcement/",
+              "/blog/five-things-us-companies-should-know-about-the-eaa/"
+            ],
+            "more": 12,
+            "why": "broken"
+          },
+          "offSite": true
+        },
+        {
+          "url": "https://hub.evinced.com/release-notes/evinced-harness%20for%20web",
+          "says": "answered 404; linked from /blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, /blog/2025-q4-new-product-and-feature-updates/",
+          "link": {
+            "paths": [],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/blog/2026-q2-new-product-and-feature-updates/",
+              "/blog/2026-q3-new-product-and-feature-updates/",
+              "/blog/2025-q4-new-product-and-feature-updates/"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        }
+      ],
+      "why": "Sites move and close: a visitor who follows one of these links meets an error page, or nothing at all, on someone else's site, reached from this one.",
+      "fix": "Point each link at where the page lives now, or take it out. The suite's link report asks every one again on each run, and fails when one that answered stops."
+    },
+    {
+      "code": "SITE-07",
+      "severity": "major",
+      "title": "1 link or button on 1 page has nothing for a screen reader to say",
+      "where": [
+        {
+          "url": "https://evinced.com/blog/seven-reasons-why-wcag-isnt-enough-for-the-eaa/",
+          "says": "`<a href=\"https://www.etsi.org/deliver/etsi_en/301500_301599…`"
+        }
+      ],
+      "listed": [
+        "link or button",
+        "links and buttons"
+      ],
+      "repeated": "Each line stands for every one alike on a page: /blog/seven-reasons-why-wcag-isnt-enough-for-the-eaa/ has 2 like the one listed.",
+      "why": "A blind visitor hears only \"link\" or \"button\", with no idea where it goes or what it does. Accessibility audits flag it under WCAG 4.1.2 (Name, Role, Value), the standard that laws such as the ADA and the European Accessibility Act are commonly measured by; an automated read shows a likely barrier, not a legal finding, so a person confirms each one.",
+      "fix": "Give each one words: visible text, an aria-label, or an alt on the image inside it (an icon link to a cart: aria-label=\"Cart\")."
+    },
+    {
+      "code": "SITE-17",
+      "severity": "minor",
+      "title": "40 pages have no description for search results; 2 pages share a description with pages that differ",
+      "where": [
+        {
+          "url": "https://evinced.com/site-map",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/how-it-fits-together",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/learn",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/careers",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/testimonials",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/privacy-policy",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/terms-of-use",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/oss-disclosure",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/mcp-tools",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/design-assistant",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/unit-tester",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/accessibility-where-and-when-it-counts/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/2026-q2-new-product-and-feature-updates/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/what-u-s-executives-need-to-know-about-eaa-enforcement/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/five-things-us-companies-should-know-about-the-eaa/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/android-connection-guide",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/site-scanner/trial-signup",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/code-today-for-easier-accessibility-triage-tomorrow/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/how-fixing-an-accessibility-bug-can-cost-15000/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/the-promise-and-peril-of-prompting/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/flow-analyzer-for-web/video-training",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/false-negatives-the-hidden-cost-of-accessibility-bugs/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/site-scanner/video-training",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/learn-eula",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation/overview-and-setup",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/site-scanner/product-documentation",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/flow-analyzer-for-web/product-documentation",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/flow-analyzer-for-mobile/product-documentation",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/products/debugger/product-documentation",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/careers/digital-accessibility-auditor",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/the-end-of-guessing/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/seven-reasons-why-wcag-isnt-enough-for-the-eaa/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/the-heart-of-the-problem-with-llms/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/what-an-automation-company-learned-from-manual-audits/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/2026-q3-new-product-and-feature-updates/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/2025-q4-new-product-and-feature-updates/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/when-skills-are-not-enough/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://evinced.com/ai/remediation",
+          "says": "shares `Evinced uses a host of AI technologies to detect accessib...`"
+        },
+        {
+          "url": "https://evinced.com/ai/monitoring",
+          "says": "shares `Evinced uses a host of AI technologies to detect accessib...`"
+        }
+      ],
+      "why": "Search results show the description under the title; without one, the search engine picks a line of the page, often the menu or a cookie notice.",
+      "fix": "Give each page a <meta name=\"description\"> of a sentence or two saying what it offers."
+    },
+    {
+      "code": "SITE-16",
+      "severity": "minor",
+      "title": "4 links on 1 page point to a part of the page that is not there",
+      "where": [
+        {
+          "url": "https://evinced.com/privacy-policy",
+          "says": "`<a href=\"#ccpasection\">`"
+        },
+        {
+          "url": "https://evinced.com/privacy-policy",
+          "says": "`<a href=\"#bookmark=id.vx1227\">`"
+        },
+        {
+          "url": "https://evinced.com/privacy-policy",
+          "says": "`<a href=\"#bookmark=id.3fwokq0\">`"
+        },
+        {
+          "url": "https://evinced.com/privacy-policy",
+          "says": "`<a href=\"#contactdetailsccpa\">`"
+        }
+      ],
+      "listed": [
+        "link",
+        "links"
+      ],
+      "repeated": "Each line stands for every one alike on a page: /privacy-policy has 7 like its 4 listed.",
+      "why": "A visitor clicks and nothing happens: the link names a #part no element on the page has.",
+      "fix": "Give the part it means the id the link names, or point the link at the right one."
+    },
+    {
+      "code": "SITE-03",
+      "severity": "minor",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "2 of the site's own links redirect before they arrive (each only to add or drop a trailing slash)",
+      "where": [
+        {
+          "url": "https://evinced.com/blog/false-negatives-the-hidden-cost-of-accessibility-bugs",
+          "says": "301 to /blog/false-negatives-the-hidden-cost-of-accessibility-bugs/; linked from /blog/how-fixing-an-accessibility-bug-can-cost-15000/"
+        },
+        {
+          "url": "https://evinced.com/blog/what-an-automation-company-learned-from-manual-audits",
+          "says": "301 to /blog/what-an-automation-company-learned-from-manual-audits/; linked from /blog/false-negatives-the-hidden-cost-of-accessibility-bugs/"
+        }
+      ],
+      "why": "Every click on one of these links costs an extra round trip before the page starts loading, and search engines see one page at two addresses.",
+      "fix": "Link to each page's final address (with or without its trailing slash, as the server serves it)."
+    },
+    {
+      "code": "SITE-15",
+      "severity": "minor",
+      "title": "1 page has no main heading; 1 page has several main headings (h1)",
+      "where": [
+        {
+          "url": "https://evinced.com/products/how-it-fits-together",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://evinced.com/learn-eula",
+          "says": "21 h1: `Evinced Learn`, `LMS Content License`, `License Restrictions`"
+        }
+      ],
+      "why": "Screen reader users jump to the h1 to learn what a page is, and search engines read it as the page's subject; none, or several competing, says neither.",
+      "fix": "Give each page one h1 naming what it shows; the site's name in the header is not it."
+    },
+    {
+      "code": "SITE-31",
+      "severity": "minor",
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "The site answers at two names, https://evinced.com and https://www.evinced.com, neither sending visitors to the other",
+      "where": [
+        {
+          "url": "https://www.evinced.com/",
+          "says": "answered 200 itself",
+          "offSite": true
+        }
+      ],
+      "why": "Search engines see every page twice, at two addresses, and split its ranking between them; links and shares point at both.",
+      "fix": "Pick one name and redirect the other to it with a 301 (one setting in most hosts and CDNs): https://www.evinced.com/ to https://evinced.com/, say."
+    },
+    {
+      "code": "SITE-29",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "The site publishes no security.txt, the file that tells security researchers whom to contact: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://evinced.com/.well-known/security.txt",
+          "says": "answered 404"
+        }
+      ],
+      "why": "Researchers who find a security problem look for /.well-known/security.txt to know whom to tell (RFC 9116); without it they may not report it, or report it publicly.",
+      "fix": "Publish /.well-known/security.txt with a Contact line (an email address or a form) and an Expires line."
+    },
+    {
+      "code": "SITE-24",
+      "severity": "info",
+      "unconfirmed": true,
+      "listed": [
+        "header",
+        "headers"
+      ],
+      "title": "Content-Security-Policy is sent in report-only mode, not enforced: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://evinced.com/",
+          "says": "the pages send Content-Security-Policy-Report-Only and no enforcing Content-Security-Policy",
+          "ofSite": true
+        }
+      ],
+      "why": "A report-only policy tells the browser to report what the policy would block, and to block nothing. It is the usual step before enforcing one: the site is part-way through adding the header, and until it is enforced, nothing limits which scripts a page may run.",
+      "fix": "Once the reports show no page needs more than the policy allows, send the same policy as Content-Security-Policy (the header name is the switch)."
+    }
+  ],
+  "siteControls": [
+    {
+      "kind": "button",
+      "words": [
+        "Why Us"
+      ],
+      "region": "header",
+      "xpath": "//button[normalize-space()='Why Us']",
+      "stability": "OK",
+      "pages": 63,
+      "seenOn": "https://evinced.com/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Products"
+      ],
+      "region": "header",
+      "xpath": "//button[normalize-space()='Products']",
+      "stability": "OK",
+      "pages": 63,
+      "seenOn": "https://evinced.com/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Developers"
+      ],
+      "region": "header",
+      "xpath": "//button[normalize-space()='Developers']",
+      "stability": "OK",
+      "pages": 63,
+      "seenOn": "https://evinced.com/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Company"
+      ],
+      "region": "header",
+      "xpath": "//button[normalize-space()='Company']",
+      "stability": "OK",
+      "pages": 63,
+      "seenOn": "https://evinced.com/"
+    }
+  ]
+}
