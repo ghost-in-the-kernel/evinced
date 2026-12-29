@@ -98,7 +98,7 @@ public class SiteMapPage extends LoadablePage<SiteMapPage> implements
      */
     @Override
     protected long crawlSettledMs() {
-        return 0;
+        return 500;
     }
 
     @Override

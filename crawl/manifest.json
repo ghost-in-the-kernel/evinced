@@ -6,18 +6,18 @@
     "models": "none"
   },
   "build": {
-    "commit": "72b74a22be661beaf98ffb0c3af89f6d24ec0c21",
+    "commit": "b1c6cd5b19e2f4a293c16daa52daff422fe06187",
     "branch": "main"
   },
   "framework": "playwright",
-  "generatedAt": "2026-12-28T20:21:27.491Z",
-  "command": "suite-builder build evinced.com",
+  "generatedAt": "2026-12-29T18:50:09.864Z",
+  "command": "suite-builder build https://evinced.com/ --fresh",
   "templates": "crawl/evinced.com.templates.json",
   "crawl": "crawl/evinced.com.crawl.json",
-  "crawlFileSaved": "2026-12-28T20:21:25.337Z",
+  "crawlFileSaved": "2026-12-29T18:50:06.935Z",
   "pages": {
     "ship": "all",
-    "crawl": "02d0fa99e3952aca",
+    "crawl": "c34fa0d1bdefe57c",
     "signedIn": false,
     "roles": []
   },
@@ -47,7 +47,7 @@
   "flags": {},
   "flagsBy": "1.39.0",
   "flagsVersion": 1,
-  "crawlSha256": "e8efe3e888e5ad503e8fcf654c373984424057acf11d8133bec2f8f814554938",
+  "crawlSha256": "e39d9187b9918cea0dced444a573dd7d4b245a45d6205d90b4e97f0314b0c255",
   "yoursHashes": {
     "CHANGES.md": "adec1efb0843e9bac1b44a811ef2aa92108abaab870d2238851846b2686948f2",
     "KNOWN-DEFECTS.md": "7991fbef55b453871934e82e0822bb280dedb4952b9200feb1f63662e166903b",

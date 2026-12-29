@@ -884,7 +884,7 @@ public final class SuiteRules {
         } else if (List.of(".md", ".xml", ".html").contains(dot)) {
             open = "<!-- ";
             close = " -->";
-        } else if (List.of(".cmd", ".json", ".tsv", ".txt").contains(dot) || name.equals("LICENSE")) {
+        } else if (List.of(".cmd", ".json", ".txt").contains(dot) || name.equals("LICENSE")) {
             return "This kind of file cannot hold a YOURS block, so a rebuild of the suite overwrites the change. Put "
                     + "your change in a"
                     + " file of your own, and put this one back from git (git checkout -- the file), or regenerate the "

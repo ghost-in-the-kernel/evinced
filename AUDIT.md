@@ -1,17 +1,16 @@
 # Automated site review: evinced.com
 
-63 pages of `https://evinced.com`, read on 2026-12-28 by Suite Builder's crawler in a real browser, logged out, as a first-time visitor sees them. Nothing was sent, bought or signed in to. This review reads the public site as it is served. It also observes the site's own security guards, as a visitor's browser sees them. It sends nothing and attacks nothing.
+63 pages of `https://evinced.com`, read on 2026-12-29 by Suite Builder's crawler in a real browser, logged out, as a first-time visitor sees them. Nothing was sent, bought or signed in to. This review reads the public site as it is served. It also observes the site's own security guards, as a visitor's browser sees them. It sends nothing and attacks nothing.
 
-## Links that need a look (4)
+## Links that need a look (3)
 
 The crawl followed each of these links and got an error or no answer. Open each one, then fix the link or the page it leads to.
 
-- `https://hub.evinced.com/login?referrer=website-login` answered 404; linked from /, /site-map, /products/how-it-fits-together, /find-more-bugs, /get-organized and 58 more; broken (SITE-33)
 - `https://www.evinced.com/mcp-tools` answered 404; linked from /blog, /blog/accessibility-where-and-when-it-counts/, /blog/2026-q2-new-product-and-feature-updates/, /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/five-things-us-companies-should-know-about-the-eaa/ and 12 more; broken (SITE-33)
 - `https://www.evinced.com/chatbot` answered 404; linked from /blog, /blog/accessibility-where-and-when-it-counts/, /blog/2026-q2-new-product-and-feature-updates/, /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/five-things-us-companies-should-know-about-the-eaa/ and 12 more; broken (SITE-33)
-- `https://hub.evinced.com/release-notes/evinced-harness%20for%20web` answered 404; linked from /blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, /blog/2025-q4-new-product-and-feature-updates/; broken (SITE-33)
+- `https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi` nothing takes the connection; linked from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/; broken (SITE-33)
 
-**2 major, 5 minor.** Not counted above: 1 minor and 1 info findings marked unconfirmed \(SITE-29, SITE-24\), listed last \(security.txt and security headers: what every free site checker reports\). Major: lets a visitor or a search engine down now. Minor: worth fixing. Info: said for the record; counts against nothing. Each finding lists every page the read saw it on.
+**2 major, 6 minor.** Not counted above: 1 minor and 1 info findings marked unconfirmed \(SITE-29, SITE-24\), listed last \(security.txt and security headers: what every free site checker reports\). Major: lets a visitor or a search engine down now. Minor: worth fixing. Info: said for the record; counts against nothing. Each finding lists every page the read saw it on.
 
 ## What this review checked
 
@@ -73,19 +72,18 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 
 </details>
 
-## Major · SITE-33: 4 links to other sites lead nowhere: the pages are gone
+## Major · SITE-33: 3 links to other sites lead nowhere: the pages are gone
 
 **Why it matters.** Sites move and close: a visitor who follows one of these links meets an error page, or nothing at all, on someone else's site, reached from this one.
 
 **Likely fix.** Point each link at where the page lives now, or take it out. The suite's link report asks every one again on each run, and fails when one that answered stops.
 
 <details open>
-<summary>4 links</summary>
+<summary>3 links</summary>
 
-- `https://hub.evinced.com/login?referrer=website-login` answered 404; linked from /, /site-map, /products/how-it-fits-together, /find-more-bugs, /get-organized and 58 more
 - `https://www.evinced.com/mcp-tools` answered 404; linked from /blog, /blog/accessibility-where-and-when-it-counts/, /blog/2026-q2-new-product-and-feature-updates/, /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/five-things-us-companies-should-know-about-the-eaa/ and 12 more
 - `https://www.evinced.com/chatbot` answered 404; linked from /blog, /blog/accessibility-where-and-when-it-counts/, /blog/2026-q2-new-product-and-feature-updates/, /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/five-things-us-companies-should-know-about-the-eaa/ and 12 more
-- `https://hub.evinced.com/release-notes/evinced-harness%20for%20web` answered 404; linked from /blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, /blog/2025-q4-new-product-and-feature-updates/
+- `https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi` nothing takes the connection; linked from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/
 
 </details>
 
@@ -173,6 +171,20 @@ Each line stands for every one alike on a page: /blog/seven-reasons-why-wcag-isn
 - `/privacy-policy` \`\<a href="\#contactdetailsccpa"\>\`
 
 Each line stands for every one alike on a page: /privacy-policy has 7 like its 4 listed.
+
+</details>
+
+## Minor · SITE-01: 2 links to other sites answer an error code but show their pages
+
+**Why it matters.** A visitor sees each page, but link checkers, search engines and monitoring trust the status: they treat these pages as missing. The other site serves them with an error code; the links on this site are not at fault.
+
+**Likely fix.** Nothing on this site. If a page matters, tell the other site's owner that it answers an error code.
+
+<details open>
+<summary>2 links</summary>
+
+- `https://hub.evinced.com/login?referrer=website-login` answers 404 but its script goes on to `https://auth.evinced.com/u/login/identifier`, titled \`Log in\`; linked from /, /site-map, /products/how-it-fits-together, /find-more-bugs, /get-organized and 58 more
+- `https://hub.evinced.com/release-notes/evinced-harness%20for%20web` answers 404 but its script goes on to `https://auth.evinced.com/u/login/identifier`, titled \`Log in\`; linked from /blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, /blog/2025-q4-new-product-and-feature-updates/
 
 </details>
 

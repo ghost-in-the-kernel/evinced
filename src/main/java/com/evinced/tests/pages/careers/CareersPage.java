@@ -100,7 +100,7 @@ public class CareersPage extends LoadablePage<CareersPage> implements
      */
     @Override
     protected long crawlSettledMs() {
-        return 0;
+        return 600;
     }
 
     @Override

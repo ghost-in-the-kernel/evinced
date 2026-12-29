@@ -99,7 +99,7 @@ public class ProductsHowItFitsPage extends LoadablePage<ProductsHowItFitsPage> i
      */
     @Override
     protected long crawlSettledMs() {
-        return 200;
+        return 0;
     }
 
     @Override

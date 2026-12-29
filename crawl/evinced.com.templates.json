@@ -4425,7 +4425,12 @@
       }
     }
   ],
-  "skipped": [],
+  "skipped": [
+    {
+      "url": "https://evinced.com/blog?category=0",
+      "reason": "duplicate of https://evinced.com/blog"
+    }
+  ],
   "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
   "findings": [
     {
@@ -4435,27 +4440,8 @@
         "link",
         "links"
       ],
-      "title": "4 links to other sites lead nowhere: the pages are gone",
+      "title": "3 links to other sites lead nowhere: the pages are gone",
       "where": [
-        {
-          "url": "https://hub.evinced.com/login?referrer=website-login",
-          "says": "answered 404; linked from /, /site-map, /products/how-it-fits-together, /find-more-bugs, /get-organized and 58 more",
-          "link": {
-            "paths": [],
-            "status": 404,
-            "answer": "answered 404",
-            "from": [
-              "/",
-              "/site-map",
-              "/products/how-it-fits-together",
-              "/find-more-bugs",
-              "/get-organized"
-            ],
-            "more": 58,
-            "why": "broken"
-          },
-          "offSite": true
-        },
         {
           "url": "https://www.evinced.com/mcp-tools",
           "says": "answered 404; linked from /blog, /blog/accessibility-where-and-when-it-counts/, /blog/2026-q2-new-product-and-feature-updates/, /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/five-things-us-companies-should-know-about-the-eaa/ and 12 more",
@@ -4495,16 +4481,14 @@
           "offSite": true
         },
         {
-          "url": "https://hub.evinced.com/release-notes/evinced-harness%20for%20web",
-          "says": "answered 404; linked from /blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, /blog/2025-q4-new-product-and-feature-updates/",
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi",
+          "says": "nothing takes the connection; linked from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/",
           "link": {
             "paths": [],
-            "status": 404,
-            "answer": "answered 404",
+            "status": null,
+            "answer": "nothing takes the connection",
             "from": [
-              "/blog/2026-q2-new-product-and-feature-updates/",
-              "/blog/2026-q3-new-product-and-feature-updates/",
-              "/blog/2025-q4-new-product-and-feature-updates/"
+              "/blog/what-u-s-executives-need-to-know-about-eaa-enforcement/"
             ],
             "more": 0,
             "why": "broken"
@@ -4739,6 +4723,29 @@
       "repeated": "Each line stands for every one alike on a page: /privacy-policy has 7 like its 4 listed.",
       "why": "A visitor clicks and nothing happens: the link names a #part no element on the page has.",
       "fix": "Give the part it means the id the link names, or point the link at the right one."
+    },
+    {
+      "code": "SITE-01",
+      "severity": "minor",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "2 links to other sites answer an error code but show their pages",
+      "where": [
+        {
+          "url": "https://hub.evinced.com/login?referrer=website-login",
+          "says": "answers 404 but its script goes on to https://auth.evinced.com/u/login/identifier, titled `Log in`; linked from /, /site-map, /products/how-it-fits-together, /find-more-bugs, /get-organized and 58 more",
+          "offSite": true
+        },
+        {
+          "url": "https://hub.evinced.com/release-notes/evinced-harness%20for%20web",
+          "says": "answers 404 but its script goes on to https://auth.evinced.com/u/login/identifier, titled `Log in`; linked from /blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, /blog/2025-q4-new-product-and-feature-updates/",
+          "offSite": true
+        }
+      ],
+      "why": "A visitor sees each page, but link checkers, search engines and monitoring trust the status: they treat these pages as missing. The other site serves them with an error code; the links on this site are not at fault.",
+      "fix": "Nothing on this site. If a page matters, tell the other site's owner that it answers an error code."
     },
     {
       "code": "SITE-03",

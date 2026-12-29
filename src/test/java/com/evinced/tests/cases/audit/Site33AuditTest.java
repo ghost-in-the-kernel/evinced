@@ -24,17 +24,16 @@ class Site33AuditTest {
 
     @Test
     @DisplayName(
-            "SITE-33 https://hub.evinced.com/login?referrer=website-login answers 404 (linked from /, /site-map, "
-            + "/products/how-it-fits-together, /find-more-bugs, /get-organized and 58 more)")
-    void site33_430c1d12() {
+            "SITE-33 "
+            + "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi "
+            + "gave no answer (linked from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/)")
+    void site33_1e0e321b() {
         boolean disabled = false;
         assumeFalse(disabled, "This test is switched off (disabled = true).");
-        Audit.item("SITE-33-430c1d12", "https://hub.evinced.com/login?referrer=website-login",
-                "SITE-33 https://hub.evinced.com/login?referrer=website-login answers 404 (linked from /, /site-map, "
-                + "/products/how-it-fits-together, /find-more-bugs, /get-organized and 58 more)")
-                .status("https://hub.evinced.com/login?referrer=website-login", "gone")
-                .from("/", "/site-map", "/products/how-it-fits-together", "/find-more-bugs", "/get-organized").more(58)
-                .softer().hold();
+        Audit.item("SITE-33-1e0e321b",
+                "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi",
+                "SITE-33 "
+                + "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi gave no answer (linked from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/)").status("https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi", "gone").from("/blog/what-u-s-executives-need-to-know-about-eaa-enforcement/").softer().hold();
     }
 
     @Test
@@ -56,24 +55,6 @@ class Site33AuditTest {
                 "/blog/2026-q2-new-product-and-feature-updates/",
                 "/blog/what-u-s-executives-need-to-know-about-eaa-enforcement/",
                 "/blog/five-things-us-companies-should-know-about-the-eaa/").more(12).softer().hold();
-    }
-
-    @Test
-    @DisplayName(
-            "SITE-33 https://hub.evinced.com/release-notes/evinced-harness%20for%20web answers 404 (linked from "
-            + "/blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, "
-            + "/blog/2025-q4-new-product-and-feature-updates/)")
-    void site33_8d1aed53() {
-        boolean disabled = false;
-        assumeFalse(disabled, "This test is switched off (disabled = true).");
-        Audit.item("SITE-33-8d1aed53", "https://hub.evinced.com/release-notes/evinced-harness%20for%20web",
-                "SITE-33 https://hub.evinced.com/release-notes/evinced-harness%20for%20web answers 404 (linked from "
-                + "/blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, "
-                + "/blog/2025-q4-new-product-and-feature-updates/)")
-                .status("https://hub.evinced.com/release-notes/evinced-harness%20for%20web", "gone")
-                .from("/blog/2026-q2-new-product-and-feature-updates/",
-                "/blog/2026-q3-new-product-and-feature-updates/", "/blog/2025-q4-new-product-and-feature-updates/")
-                .softer().hold();
     }
 
     @Test

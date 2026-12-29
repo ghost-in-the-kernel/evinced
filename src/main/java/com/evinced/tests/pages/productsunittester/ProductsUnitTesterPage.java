@@ -100,7 +100,7 @@ public class ProductsUnitTesterPage extends LoadablePage<ProductsUnitTesterPage>
      */
     @Override
     protected long crawlSettledMs() {
-        return 400;
+        return 300;
     }
 
     @Override

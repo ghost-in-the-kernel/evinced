@@ -100,7 +100,7 @@ public class GetOrganizedPage extends LoadablePage<GetOrganizedPage> implements
      */
     @Override
     protected long crawlSettledMs() {
-        return 200;
+        return 300;
     }
 
     @Override

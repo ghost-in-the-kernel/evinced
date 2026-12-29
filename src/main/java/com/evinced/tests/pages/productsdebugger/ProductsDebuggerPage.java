@@ -100,7 +100,7 @@ public class ProductsDebuggerPage extends LoadablePage<ProductsDebuggerPage> imp
      */
     @Override
     protected long crawlSettledMs() {
-        return 400;
+        return 200;
     }
 
     @Override

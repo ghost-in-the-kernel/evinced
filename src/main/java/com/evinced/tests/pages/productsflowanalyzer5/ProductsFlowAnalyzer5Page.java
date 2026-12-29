@@ -109,7 +109,7 @@ public class ProductsFlowAnalyzer5Page extends LoadablePage<ProductsFlowAnalyzer
      */
     @Override
     protected long crawlSettledMs() {
-        return 400;
+        return 300;
     }
 
     @Override

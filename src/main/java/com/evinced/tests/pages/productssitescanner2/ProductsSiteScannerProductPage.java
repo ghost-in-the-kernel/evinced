@@ -100,7 +100,7 @@ public class ProductsSiteScannerProductPage extends LoadablePage<ProductsSiteSca
      */
     @Override
     protected long crawlSettledMs() {
-        return 400;
+        return 300;
     }
 
     @Override

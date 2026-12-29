@@ -30,7 +30,10 @@ public final class Audit {
     static final int[][] BROKEN = { {402, 402}, {404, 404}, {406, 406}, {409, 428}, {430, 450}, {452, 498},
             {500, 599} };
     /** The audit's findings that no test checks again, each with the reason. The run's last lines count them. */
-    static final List<List<String>> UNCHECKED = List.of();
+    static final List<List<String>> UNCHECKED = List.of(
+            List.of("SITE-01",
+                    "none of its lines is one a test can ask again as the crawl saw it (a request the browser refused, "
+                    + "words cut short): read it in the audit"));
     /**
      * The first line of a bug that Suite Builder filed. A file without this line was written by a user, and its items
      * are expected to be open.

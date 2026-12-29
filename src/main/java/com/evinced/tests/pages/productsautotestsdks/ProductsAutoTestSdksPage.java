@@ -100,7 +100,7 @@ public class ProductsAutoTestSdksPage extends LoadablePage<ProductsAutoTestSdksP
      */
     @Override
     protected long crawlSettledMs() {
-        return 400;
+        return 200;
     }
 
     @Override

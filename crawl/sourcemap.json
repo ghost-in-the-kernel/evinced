@@ -2,7 +2,7 @@
   "version": 2,
   "crawl": {
     "file": "crawl/evinced.com.crawl.json",
-    "sha256": "e8efe3e888e5ad503e8fcf654c373984424057acf11d8133bec2f8f814554938"
+    "sha256": "e39d9187b9918cea0dced444a573dd7d4b245a45d6205d90b4e97f0314b0c255"
   },
   "entities": {
     "type:/": {
@@ -335,7 +335,7 @@
         "page SiteMapPage opens ()",
         "page SiteMapPage url-shapes /site-map",
         "page SiteMapPage doors click, read, verify",
-        "page SiteMapPage settles 0",
+        "page SiteMapPage settles 500",
         "page SiteMapPage title is \"Evinced, Inc. - Site Map\""
       ],
       "evidence": [
@@ -372,7 +372,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/sitemap/SiteMapPage.java",
           "line": 100,
-          "fact": "page SiteMapPage settles 0",
+          "fact": "page SiteMapPage settles 500",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -944,7 +944,7 @@
         "page ProductsHowItFitsPage opens ()",
         "page ProductsHowItFitsPage url-shapes /products/how-it-fits-together",
         "page ProductsHowItFitsPage doors click, read, verify",
-        "page ProductsHowItFitsPage settles 200",
+        "page ProductsHowItFitsPage settles 0",
         "page ProductsHowItFitsPage title is \"How it all fits - Evinced, Inc.\""
       ],
       "evidence": [
@@ -981,7 +981,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/productshowitfits/ProductsHowItFitsPage.java",
           "line": 101,
-          "fact": "page ProductsHowItFitsPage settles 200",
+          "fact": "page ProductsHowItFitsPage settles 0",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -1791,7 +1791,7 @@
         "page GetOrganizedPage opens ()",
         "page GetOrganizedPage url-shapes /get-organized",
         "page GetOrganizedPage doors click, read, verify",
-        "page GetOrganizedPage settles 200",
+        "page GetOrganizedPage settles 300",
         "page GetOrganizedPage title is \"Get Organized - Evinced, Inc.\""
       ],
       "evidence": [
@@ -1828,7 +1828,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/getorganized/GetOrganizedPage.java",
           "line": 102,
-          "fact": "page GetOrganizedPage settles 200",
+          "fact": "page GetOrganizedPage settles 300",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -2113,7 +2113,7 @@
         "page StayInControlPage opens ()",
         "page StayInControlPage url-shapes /stay-in-control",
         "page StayInControlPage doors click, read, verify",
-        "page StayInControlPage settles 300",
+        "page StayInControlPage settles 200",
         "page StayInControlPage title is \"Stay In Control - Evinced, Inc.\""
       ],
       "evidence": [
@@ -2150,7 +2150,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/stayincontrol/StayInControlPage.java",
           "line": 102,
-          "fact": "page StayInControlPage settles 300",
+          "fact": "page StayInControlPage settles 200",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -3744,7 +3744,7 @@
         "page TechnologyPage opens ()",
         "page TechnologyPage url-shapes /technology",
         "page TechnologyPage doors click, read, verify",
-        "page TechnologyPage settles 100",
+        "page TechnologyPage settles 300",
         "page TechnologyPage title is \"Technology\""
       ],
       "evidence": [
@@ -3781,7 +3781,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/technology/TechnologyPage.java",
           "line": 102,
-          "fact": "page TechnologyPage settles 100",
+          "fact": "page TechnologyPage settles 300",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -4262,7 +4262,7 @@
         "page CareersPage opens ()",
         "page CareersPage url-shapes /careers",
         "page CareersPage doors click, read, verify",
-        "page CareersPage settles 0",
+        "page CareersPage settles 600",
         "page CareersPage title is \"Careers\""
       ],
       "evidence": [
@@ -4299,7 +4299,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/careers/CareersPage.java",
           "line": 102,
-          "fact": "page CareersPage settles 0",
+          "fact": "page CareersPage settles 600",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -5053,7 +5053,7 @@
         "page TermsOfUsePage opens ()",
         "page TermsOfUsePage url-shapes /terms-of-use",
         "page TermsOfUsePage doors click, read, verify",
-        "page TermsOfUsePage settles 300",
+        "page TermsOfUsePage settles 400",
         "page TermsOfUsePage title is \"Terms of Use - Evinced, Inc.\""
       ],
       "evidence": [
@@ -5090,7 +5090,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/termsofuse/TermsOfUsePage.java",
           "line": 101,
-          "fact": "page TermsOfUsePage settles 300",
+          "fact": "page TermsOfUsePage settles 400",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -6152,7 +6152,7 @@
         "page ProductsFlowAnalyzerPage opens ()",
         "page ProductsFlowAnalyzerPage url-shapes /products/flow-analyzer-for-web",
         "page ProductsFlowAnalyzerPage doors click, read, verify",
-        "page ProductsFlowAnalyzerPage settles 200",
+        "page ProductsFlowAnalyzerPage settles 300",
         "page ProductsFlowAnalyzerPage title is \"Web Flow Analyzer - Evinced, Inc.\""
       ],
       "evidence": [
@@ -6189,7 +6189,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/productsflowanalyzer/ProductsFlowAnalyzerPage.java",
           "line": 102,
-          "fact": "page ProductsFlowAnalyzerPage settles 200",
+          "fact": "page ProductsFlowAnalyzerPage settles 300",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -6530,7 +6530,7 @@
         "page ProductsFlowAnalyzer2Page opens ()",
         "page ProductsFlowAnalyzer2Page url-shapes /products/flow-analyzer-for-mobile",
         "page ProductsFlowAnalyzer2Page doors click, read, verify",
-        "page ProductsFlowAnalyzer2Page settles 300",
+        "page ProductsFlowAnalyzer2Page settles 400",
         "page ProductsFlowAnalyzer2Page title is \"Mobile Flow Analyzer - Evinced, Inc.\""
       ],
       "evidence": [
@@ -6567,7 +6567,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/productsflowanalyzer2/ProductsFlowAnalyzer2Page.java",
           "line": 102,
-          "fact": "page ProductsFlowAnalyzer2Page settles 300",
+          "fact": "page ProductsFlowAnalyzer2Page settles 400",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -6880,7 +6880,7 @@
         "page ProductsAutoTestSdksPage opens ()",
         "page ProductsAutoTestSdksPage url-shapes /products/auto-test-sdks",
         "page ProductsAutoTestSdksPage doors click, read, verify",
-        "page ProductsAutoTestSdksPage settles 400",
+        "page ProductsAutoTestSdksPage settles 200",
         "page ProductsAutoTestSdksPage title is \"Test Automation SDKs - Evinced, Inc.\""
       ],
       "evidence": [
@@ -6917,7 +6917,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/productsautotestsdks/ProductsAutoTestSdksPage.java",
           "line": 102,
-          "fact": "page ProductsAutoTestSdksPage settles 400",
+          "fact": "page ProductsAutoTestSdksPage settles 200",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -7314,7 +7314,7 @@
         "page ProductsDesignAssistantPage opens ()",
         "page ProductsDesignAssistantPage url-shapes /products/design-assistant",
         "page ProductsDesignAssistantPage doors click, read, verify",
-        "page ProductsDesignAssistantPage settles 300",
+        "page ProductsDesignAssistantPage settles 200",
         "page ProductsDesignAssistantPage title is \"Design Assistant - Evinced, Inc.\""
       ],
       "evidence": [
@@ -7351,7 +7351,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/productsdesignassistant/ProductsDesignAssistantPage.java",
           "line": 102,
-          "fact": "page ProductsDesignAssistantPage settles 300",
+          "fact": "page ProductsDesignAssistantPage settles 200",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -7664,7 +7664,7 @@
         "page ProductsUnitTesterPage opens ()",
         "page ProductsUnitTesterPage url-shapes /products/unit-tester",
         "page ProductsUnitTesterPage doors click, read, verify",
-        "page ProductsUnitTesterPage settles 400",
+        "page ProductsUnitTesterPage settles 300",
         "page ProductsUnitTesterPage title is \"Unit Tester - Evinced, Inc.\""
       ],
       "evidence": [
@@ -7701,7 +7701,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/productsunittester/ProductsUnitTesterPage.java",
           "line": 102,
-          "fact": "page ProductsUnitTesterPage settles 400",
+          "fact": "page ProductsUnitTesterPage settles 300",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -8364,7 +8364,7 @@
         "page ProductsDebuggerPage opens ()",
         "page ProductsDebuggerPage url-shapes /products/debugger",
         "page ProductsDebuggerPage doors click, read, verify",
-        "page ProductsDebuggerPage settles 400",
+        "page ProductsDebuggerPage settles 200",
         "page ProductsDebuggerPage title is \"Debugger - Evinced, Inc.\""
       ],
       "evidence": [
@@ -8401,7 +8401,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/productsdebugger/ProductsDebuggerPage.java",
           "line": 102,
-          "fact": "page ProductsDebuggerPage settles 400",
+          "fact": "page ProductsDebuggerPage settles 200",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -10551,7 +10551,7 @@
         "page ProductsFlowAnalyzer3Page opens ()",
         "page ProductsFlowAnalyzer3Page url-shapes /products/flow-analyzer-for-mobile/product-documentation/android-connection-guide",
         "page ProductsFlowAnalyzer3Page doors click, read, verify",
-        "page ProductsFlowAnalyzer3Page settles 400",
+        "page ProductsFlowAnalyzer3Page settles 500",
         "page ProductsFlowAnalyzer3Page title is \"Android Connection Guide - Evinced, Inc.\""
       ],
       "evidence": [
@@ -10588,7 +10588,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/productsflowanalyzer3/ProductsFlowAnalyzer3Page.java",
           "line": 110,
-          "fact": "page ProductsFlowAnalyzer3Page settles 400",
+          "fact": "page ProductsFlowAnalyzer3Page settles 500",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -12744,7 +12744,7 @@
         "page ProductsFlowAnalyzer5Page opens ()",
         "page ProductsFlowAnalyzer5Page url-shapes /products/flow-analyzer-for-mobile/product-documentation/overview-and-setup",
         "page ProductsFlowAnalyzer5Page doors click, read, verify",
-        "page ProductsFlowAnalyzer5Page settles 400",
+        "page ProductsFlowAnalyzer5Page settles 300",
         "page ProductsFlowAnalyzer5Page title is \"Mobile Flow Analyzer User Guide - Evinced, Inc.\""
       ],
       "evidence": [
@@ -12781,7 +12781,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/productsflowanalyzer5/ProductsFlowAnalyzer5Page.java",
           "line": 111,
-          "fact": "page ProductsFlowAnalyzer5Page settles 400",
+          "fact": "page ProductsFlowAnalyzer5Page settles 300",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -13514,7 +13514,7 @@
         "page ProductsSiteScannerProductPage opens ()",
         "page ProductsSiteScannerProductPage url-shapes /products/site-scanner/product-documentation",
         "page ProductsSiteScannerProductPage doors click, read, verify",
-        "page ProductsSiteScannerProductPage settles 400",
+        "page ProductsSiteScannerProductPage settles 300",
         "page ProductsSiteScannerProductPage title is \"Site Scanner Product Guide - Evinced, Inc.\""
       ],
       "evidence": [
@@ -13551,7 +13551,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/productssitescanner2/ProductsSiteScannerProductPage.java",
           "line": 102,
-          "fact": "page ProductsSiteScannerProductPage settles 400",
+          "fact": "page ProductsSiteScannerProductPage settles 300",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -15614,7 +15614,7 @@
         "page ProductsDebuggerProductDocumentationPage opens ()",
         "page ProductsDebuggerProductDocumentationPage url-shapes /products/debugger/product-documentation",
         "page ProductsDebuggerProductDocumentationPage doors click, read, verify",
-        "page ProductsDebuggerProductDocumentationPage settles 400",
+        "page ProductsDebuggerProductDocumentationPage settles 300",
         "page ProductsDebuggerProductDocumentationPage title is \"Debugger Guide - Evinced, Inc.\""
       ],
       "evidence": [
@@ -15651,7 +15651,7 @@
         {
           "file": "src/main/java/com/evinced/tests/pages/productsdebuggerproduct/ProductsDebuggerProductDocumentationPage.java",
           "line": 102,
-          "fact": "page ProductsDebuggerProductDocumentationPage settles 400",
+          "fact": "page ProductsDebuggerProductDocumentationPage settles 300",
           "why": "the median of its pages read, after their load event, the crawl's quiet windows taken out"
         },
         {
@@ -23041,18 +23041,18 @@
         }
       ]
     },
-    "audit:SITE-33-430c1d12": {
+    "audit:SITE-33-1e0e321b": {
       "kind": "audit",
       "why": "the crawl found it (SITE-33); a test re-checks it softly, and the ledger says what is expected",
       "facts": [
-        "audit SITE-33-430c1d12 \"https://hub.evinced.com/login?referrer=website-login\" \"SITE-33 https://hub.evinced.com/login?referrer=website-login answers 404 (linked from /, /site-map, /products/how-it-fits-together, /find-more-bugs, /get-organized and 58 more)\": status https://hub.evinced.com/login?referrer=website-login gone; from / /site-map /products/how-it-fits-together /find-more-bugs /get-organized; more 58; softer"
+        "audit SITE-33-1e0e321b \"https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi\" \"SITE-33 https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi gave no answer (linked from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/)\": status https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi gone; from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/; softer"
       ],
       "evidence": [],
       "generated": [
         {
           "file": "src/test/java/com/evinced/tests/cases/audit/Site33AuditTest.java",
-          "line": 32,
-          "fact": "audit SITE-33-430c1d12 \"https://hub.evinced.com/login?referrer=website-login\" \"SITE-33 https://hub.evinced.com/login?referrer=website-login answers 404 (linked from /, /site-map, /products/how-it-fits-together, /find-more-bugs, /get-organized and 58 more)\": status https://hub.evinced.com/login?referrer=website-login gone; from / /site-map /products/how-it-fits-together /find-more-bugs /get-organized; more 58; softer",
+          "line": 33,
+          "fact": "audit SITE-33-1e0e321b \"https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi\" \"SITE-33 https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi gave no answer (linked from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/)\": status https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi gone; from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/; softer",
           "why": "the crawl found it (SITE-33); a test re-checks it softly, and the ledger says what is expected"
         }
       ]
@@ -23067,24 +23067,8 @@
       "generated": [
         {
           "file": "src/test/java/com/evinced/tests/cases/audit/Site33AuditTest.java",
-          "line": 49,
+          "line": 48,
           "fact": "audit SITE-33-78bbce23 \"https://www.evinced.com/chatbot\" \"SITE-33 https://www.evinced.com/chatbot answers 404 (linked from /blog, /blog/accessibility-where-and-when-it-counts/, /blog/2026-q2-new-product-and-feature-updates/, /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/five-things-us-companies-should-know-about-the-eaa/ and 12 more)\": status https://www.evinced.com/chatbot gone; from /blog /blog/accessibility-where-and-when-it-counts/ /blog/2026-q2-new-product-and-feature-updates/ /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/ /blog/five-things-us-companies-should-know-about-the-eaa/; more 12; softer",
-          "why": "the crawl found it (SITE-33); a test re-checks it softly, and the ledger says what is expected"
-        }
-      ]
-    },
-    "audit:SITE-33-8d1aed53": {
-      "kind": "audit",
-      "why": "the crawl found it (SITE-33); a test re-checks it softly, and the ledger says what is expected",
-      "facts": [
-        "audit SITE-33-8d1aed53 \"https://hub.evinced.com/release-notes/evinced-harness%20for%20web\" \"SITE-33 https://hub.evinced.com/release-notes/evinced-harness%20for%20web answers 404 (linked from /blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, /blog/2025-q4-new-product-and-feature-updates/)\": status https://hub.evinced.com/release-notes/evinced-harness%20for%20web gone; from /blog/2026-q2-new-product-and-feature-updates/ /blog/2026-q3-new-product-and-feature-updates/ /blog/2025-q4-new-product-and-feature-updates/; softer"
-      ],
-      "evidence": [],
-      "generated": [
-        {
-          "file": "src/test/java/com/evinced/tests/cases/audit/Site33AuditTest.java",
-          "line": 69,
-          "fact": "audit SITE-33-8d1aed53 \"https://hub.evinced.com/release-notes/evinced-harness%20for%20web\" \"SITE-33 https://hub.evinced.com/release-notes/evinced-harness%20for%20web answers 404 (linked from /blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, /blog/2025-q4-new-product-and-feature-updates/)\": status https://hub.evinced.com/release-notes/evinced-harness%20for%20web gone; from /blog/2026-q2-new-product-and-feature-updates/ /blog/2026-q3-new-product-and-feature-updates/ /blog/2025-q4-new-product-and-feature-updates/; softer",
           "why": "the crawl found it (SITE-33); a test re-checks it softly, and the ledger says what is expected"
         }
       ]
@@ -23099,7 +23083,7 @@
       "generated": [
         {
           "file": "src/test/java/com/evinced/tests/cases/audit/Site33AuditTest.java",
-          "line": 88,
+          "line": 69,
           "fact": "audit SITE-33-97894f40 \"https://www.evinced.com/mcp-tools\" \"SITE-33 https://www.evinced.com/mcp-tools answers 404 (linked from /blog, /blog/accessibility-where-and-when-it-counts/, /blog/2026-q2-new-product-and-feature-updates/, /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/five-things-us-companies-should-know-about-the-eaa/ and 12 more)\": status https://www.evinced.com/mcp-tools gone; from /blog /blog/accessibility-where-and-when-it-counts/ /blog/2026-q2-new-product-and-feature-updates/ /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/ /blog/five-things-us-companies-should-know-about-the-eaa/; more 12; softer",
           "why": "the crawl found it (SITE-33); a test re-checks it softly, and the ledger says what is expected"
         }
@@ -23134,6 +23118,22 @@
           "line": 14,
           "fact": "audit version (?:^|[\\s/(]|\\bv)\\d",
           "why": "what a header announcing a version is, rendered so no back end decides it"
+        }
+      ]
+    },
+    "audit:unchecked:SITE-01": {
+      "kind": "audit",
+      "why": "none of its lines is one a test can ask again as the crawl saw it (a request the browser refused, words cut short): read it in the audit",
+      "facts": [
+        "audit unchecked SITE-01"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/java/com/evinced/tests/framework/Audit.java",
+          "line": 33,
+          "fact": "audit unchecked SITE-01",
+          "why": "none of its lines is one a test can ask again as the crawl saw it (a request the browser refused, words cut short): read it in the audit"
         }
       ]
     },
@@ -24177,6 +24177,22 @@
         }
       ]
     },
+    "test:link:/blog?category=0": {
+      "kind": "test",
+      "why": "the crawl requested it and it answered 200; the link report holds it to that",
+      "facts": [
+        "test link /blog?category=0 was 200 from /blog"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/links.tsv",
+          "line": 66,
+          "fact": "test link /blog?category=0 was 200 from /blog",
+          "why": "the crawl requested it and it answered 200; the link report holds it to that"
+        }
+      ]
+    },
     "test:external:https://developer.evinced.com/": {
       "kind": "test",
       "why": "it answered 200 after the crawl; the link report fails when it is gone",
@@ -24227,17 +24243,17 @@
     },
     "test:external:https://hub.evinced.com/login?referrer=website-login": {
       "kind": "test",
-      "why": "it answered 404 after the crawl: already broken, listed as known",
+      "why": "it answered 404: the site keeps test tools out (it opened in a browser alone), so the link report lists it and judges nothing",
       "facts": [
-        "test external link https://hub.evinced.com/login?referrer=website-login was 404 broken from /, /site-map, /products/how-it-fits-together"
+        "test external link https://hub.evinced.com/login?referrer=website-login was 404 barred from /, /site-map, /products/how-it-fits-together"
       ],
       "evidence": [],
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
           "line": 6,
-          "fact": "test external link https://hub.evinced.com/login?referrer=website-login was 404 broken from /, /site-map, /products/how-it-fits-together",
-          "why": "it answered 404 after the crawl: already broken, listed as known"
+          "fact": "test external link https://hub.evinced.com/login?referrer=website-login was 404 barred from /, /site-map, /products/how-it-fits-together",
+          "why": "it answered 404: the site keeps test tools out (it opened in a browser alone), so the link report lists it and judges nothing"
         }
       ]
     },
@@ -24531,17 +24547,17 @@
     },
     "test:external:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0882": {
       "kind": "test",
-      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "why": "it answered 202 after the crawl; the link report fails when it is gone",
       "facts": [
-        "test external link https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0882 was 200 alive from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/seven-reasons-why-wcag-isnt-enough-for-the-eaa/"
+        "test external link https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0882 was 202 alive from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/seven-reasons-why-wcag-isnt-enough-for-the-eaa/"
       ],
       "evidence": [],
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
           "line": 25,
-          "fact": "test external link https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0882 was 200 alive from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/seven-reasons-why-wcag-isnt-enough-for-the-eaa/",
-          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+          "fact": "test external link https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0882 was 202 alive from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/seven-reasons-why-wcag-isnt-enough-for-the-eaa/",
+          "why": "it answered 202 after the crawl; the link report fails when it is gone"
         }
       ]
     },
@@ -24691,17 +24707,17 @@
     },
     "test:external:https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019L0882": {
       "kind": "test",
-      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "why": "it answered 202 after the crawl; the link report fails when it is gone",
       "facts": [
-        "test external link https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019L0882 was 200 alive from /blog/five-things-us-companies-should-know-about-the-eaa/, /blog/the-heart-of-the-problem-with-llms/, /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/"
+        "test external link https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019L0882 was 202 alive from /blog/five-things-us-companies-should-know-about-the-eaa/, /blog/the-heart-of-the-problem-with-llms/, /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/"
       ],
       "evidence": [],
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
           "line": 35,
-          "fact": "test external link https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019L0882 was 200 alive from /blog/five-things-us-companies-should-know-about-the-eaa/, /blog/the-heart-of-the-problem-with-llms/, /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
-          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+          "fact": "test external link https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32019L0882 was 202 alive from /blog/five-things-us-companies-should-know-about-the-eaa/, /blog/the-heart-of-the-problem-with-llms/, /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
+          "why": "it answered 202 after the crawl; the link report fails when it is gone"
         }
       ]
     },
@@ -24803,49 +24819,33 @@
     },
     "test:external:https://eur-lex.europa.eu/eli/dir/2019/882/oj": {
       "kind": "test",
-      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "why": "it answered 202 after the crawl; the link report fails when it is gone",
       "facts": [
-        "test external link https://eur-lex.europa.eu/eli/dir/2019/882/oj was 200 alive from /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/"
+        "test external link https://eur-lex.europa.eu/eli/dir/2019/882/oj was 202 alive from /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/"
       ],
       "evidence": [],
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
           "line": 42,
-          "fact": "test external link https://eur-lex.europa.eu/eli/dir/2019/882/oj was 200 alive from /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
-          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+          "fact": "test external link https://eur-lex.europa.eu/eli/dir/2019/882/oj was 202 alive from /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
+          "why": "it answered 202 after the crawl; the link report fails when it is gone"
         }
       ]
     },
     "test:external:https://hub.evinced.com/release-notes/evinced-harness%20for%20web": {
       "kind": "test",
-      "why": "it answered 404 after the crawl: already broken, listed as known",
+      "why": "it answered 404: the site keeps test tools out (it opened in a browser alone), so the link report lists it and judges nothing",
       "facts": [
-        "test external link https://hub.evinced.com/release-notes/evinced-harness%20for%20web was 404 broken from /blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, /blog/2025-q4-new-product-and-feature-updates/"
+        "test external link https://hub.evinced.com/release-notes/evinced-harness%20for%20web was 404 barred from /blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, /blog/2025-q4-new-product-and-feature-updates/"
       ],
       "evidence": [],
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
           "line": 43,
-          "fact": "test external link https://hub.evinced.com/release-notes/evinced-harness%20for%20web was 404 broken from /blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, /blog/2025-q4-new-product-and-feature-updates/",
-          "why": "it answered 404 after the crawl: already broken, listed as known"
-        }
-      ]
-    },
-    "test:external:https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi": {
-      "kind": "test",
-      "why": "it answered 200 after the crawl; the link report fails when it is gone",
-      "facts": [
-        "test external link https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi was 200 alive from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/"
-      ],
-      "evidence": [],
-      "generated": [
-        {
-          "file": "src/test/resources/link-report/external.tsv",
-          "line": 44,
-          "fact": "test external link https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?cn=2013022819&la=F&language=fr&table_name=loi was 200 alive from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/",
-          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+          "fact": "test external link https://hub.evinced.com/release-notes/evinced-harness%20for%20web was 404 barred from /blog/2026-q2-new-product-and-feature-updates/, /blog/2026-q3-new-product-and-feature-updates/, /blog/2025-q4-new-product-and-feature-updates/",
+          "why": "it answered 404: the site keeps test tools out (it opened in a browser alone), so the link report lists it and judges nothing"
         }
       ]
     },
@@ -24859,7 +24859,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 45,
+          "line": 44,
           "fact": "test external link https://legilux.public.lu/eli/etat/leg/loi/2023/03/08/a133/jo was 200 alive from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -24875,7 +24875,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 46,
+          "line": 45,
           "fact": "test external link https://www.linkedin.com/in/susanna-laurin-46615a1ab/ was 999 barred from /blog/five-things-us-companies-should-know-about-the-eaa/, /blog/seven-reasons-why-wcag-isnt-enough-for-the-eaa/, /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
           "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
         }
@@ -24891,7 +24891,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 47,
+          "line": 46,
           "fact": "test external link https://www.linkedin.com/company/funkafoundation was 999 barred from /blog/five-things-us-companies-should-know-about-the-eaa/, /blog/seven-reasons-why-wcag-isnt-enough-for-the-eaa/, /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
           "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
         }
@@ -24907,7 +24907,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 48,
+          "line": 47,
           "fact": "test external link https://developer.android.com/studio was 200 alive from /products/flow-analyzer-for-mobile/product-documentation/android-connection-guide, /products/flow-analyzer-for-mobile/product-documentation/overview-and-setup",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -24923,7 +24923,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 49,
+          "line": 48,
           "fact": "test external link https://learn.evinced.com/ was 200 alive from /learn",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -24939,7 +24939,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 50,
+          "line": 49,
           "fact": "test external link https://www.linkedin.com/in/nthadani/ was 999 barred from /blog, /blog/the-end-of-guessing/",
           "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
         }
@@ -24955,7 +24955,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 51,
+          "line": 50,
           "fact": "test external link https://www.linkedin.com/in/benbracha/ was 999 barred from /blog, /blog/code-today-for-easier-accessibility-triage-tomorrow/",
           "why": "it answered 999: the site keeps test tools out, so the link report lists it and judges nothing"
         }
@@ -24971,7 +24971,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 52,
+          "line": 51,
           "fact": "test external link https://www.evinced.com/ was 200 alive from /privacy-policy, /terms-of-use",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -24987,7 +24987,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 53,
+          "line": 52,
           "fact": "test external link https://www.evinced.com/blog/the-end-of-guessing was 200 alive from /blog/accessibility-where-and-when-it-counts/, /blog/when-skills-are-not-enough/",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25003,7 +25003,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 54,
+          "line": 53,
           "fact": "test external link https://www.economie.gouv.fr/dgccrf was 403 barred from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/five-things-us-companies-should-know-about-the-eaa/",
           "why": "it answered 403: the site keeps test tools out, so the link report lists it and judges nothing"
         }
@@ -25019,7 +25019,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 55,
+          "line": 54,
           "fact": "test external link https://narodne-novine.nn.hr/clanci/sluzbeni/2025_06_89_1231.html was 200 alive from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25035,7 +25035,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 56,
+          "line": 55,
           "fact": "test external link https://www.gesetze-im-internet.de/bfsg/__37.html was 200 alive from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25051,7 +25051,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 57,
+          "line": 56,
           "fact": "test external link https://static.slov-lex.sk/pdf/SK/ZZ/2022/351/ZZ_2022_351_20260530.pdf was 200 alive from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25067,7 +25067,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 58,
+          "line": 57,
           "fact": "test external link https://zoek.officielebekendmakingen.nl/stb-2024-87.html was 200 alive from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25083,7 +25083,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 59,
+          "line": 58,
           "fact": "test external link https://www.cylaw.org/nomoi/arith/2024_1_057.pdf was 403 barred from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
           "why": "it answered 403: the site keeps test tools out, so the link report lists it and judges nothing"
         }
@@ -25099,7 +25099,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 60,
+          "line": 59,
           "fact": "test external link https://www.irishstatutebook.ie/eli/2023/si/636/made/en/print was 200 alive from /blog/what-u-s-executives-need-to-know-about-eaa-enforcement/, /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25115,7 +25115,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 61,
+          "line": 60,
           "fact": "test external link https://www.w3.org/TR/WCAG21/ was 200 alive from /blog/five-things-us-companies-should-know-about-the-eaa/, /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25131,7 +25131,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 62,
+          "line": 61,
           "fact": "test external link https://www.w3.org/TR/WCAG22/ was 200 alive from /blog/five-things-us-companies-should-know-about-the-eaa/, /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25147,7 +25147,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 63,
+          "line": 62,
           "fact": "test external link https://single-market-economy.ec.europa.eu/single-market/ce-marking_en was 200 alive from /blog/five-things-us-companies-should-know-about-the-eaa/, /blog/why-u-s-companies-need-to-pay-attention-to-the-eaa/",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25163,7 +25163,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 64,
+          "line": 63,
           "fact": "test external link https://developer.android.com/tools/adb was 200 alive from /products/flow-analyzer-for-mobile/product-documentation/android-connection-guide, /products/flow-analyzer-for-mobile/product-documentation/overview-and-setup",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25179,7 +25179,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 65,
+          "line": 64,
           "fact": "test external link https://developer.android.com/tools/releases/platform-tools was 200 alive from /products/flow-analyzer-for-mobile/product-documentation/android-connection-guide",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25195,7 +25195,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 66,
+          "line": 65,
           "fact": "test external link https://brew.sh/ was 200 alive from /products/flow-analyzer-for-mobile/product-documentation/android-connection-guide, /products/flow-analyzer-for-mobile/product-documentation/ios-connection-guide",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25211,7 +25211,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 67,
+          "line": 66,
           "fact": "test external link https://microsoft.github.io/a11y-llm-eval-report/index.html was 200 alive from /blog/the-promise-and-peril-of-prompting/, /blog/when-skills-are-not-enough/",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25227,7 +25227,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 68,
+          "line": 67,
           "fact": "test external link https://hub.evinced.com/ was 200 alive from /products/flow-analyzer-for-web/product-documentation, /products/debugger/product-documentation",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25243,7 +25243,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 69,
+          "line": 68,
           "fact": "test external link https://www.w3.org/TR/wai-aria-1.2/ was 200 alive from /products/debugger/product-documentation",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25259,7 +25259,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 70,
+          "line": 69,
           "fact": "test external link https://support.google.com/chrome/answer/95647?hl=en was 200 alive from /privacy-policy",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25275,7 +25275,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 71,
+          "line": 70,
           "fact": "test external link https://support.mozilla.org/en-US/kb/cookies-information-websites-store-on-your-computer was 200 alive from /privacy-policy",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25291,7 +25291,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 72,
+          "line": 71,
           "fact": "test external link http://help.apple.com/safari/mac/8.0/ was 200 alive from /privacy-policy",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25307,7 +25307,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 73,
+          "line": 72,
           "fact": "test external link https://support.microsoft.com/en-us/windows/delete-and-manage-cookies-168dab11-0753-043d-7c16-ede5947fc64d was 200 alive from /privacy-policy",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25323,7 +25323,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 74,
+          "line": 73,
           "fact": "test external link https://help.opera.com/en/latest/web-preferences/ was 200 alive from /privacy-policy",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25339,7 +25339,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 75,
+          "line": 74,
           "fact": "test external link https://www.google.com/policies/privacy/partners/ was 200 alive from /privacy-policy",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25355,7 +25355,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 76,
+          "line": 75,
           "fact": "test external link https://tools.google.com/dlpage/gaoptout was 200 alive from /privacy-policy",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25371,7 +25371,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 77,
+          "line": 76,
           "fact": "test external link https://help.comeet.co/en/articles/5968370-privacy-policy was 200 alive from /privacy-policy",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25387,7 +25387,7 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 78,
+          "line": 77,
           "fact": "test external link https://dev.evinced.com/ai/remediation was 200 alive from /ai/detection",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
@@ -25403,8 +25403,24 @@
       "generated": [
         {
           "file": "src/test/resources/link-report/external.tsv",
-          "line": 79,
+          "line": 78,
           "fact": "test external link https://cursor.com/ was 200 alive from /ai/remediation",
+          "why": "it answered 200 after the crawl; the link report fails when it is gone"
+        }
+      ]
+    },
+    "test:external:http://www.windsurf.com/": {
+      "kind": "test",
+      "why": "it answered 200 after the crawl; the link report fails when it is gone",
+      "facts": [
+        "test external link http://www.windsurf.com/ was 200 alive from /ai/remediation"
+      ],
+      "evidence": [],
+      "generated": [
+        {
+          "file": "src/test/resources/link-report/external.tsv",
+          "line": 79,
+          "fact": "test external link http://www.windsurf.com/ was 200 alive from /ai/remediation",
           "why": "it answered 200 after the crawl; the link report fails when it is gone"
         }
       ]

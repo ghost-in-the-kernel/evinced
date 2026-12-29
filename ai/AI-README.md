@@ -223,7 +223,7 @@ The main crawl follows links only, logged out, and sends no form (a journey's wa
 anything behind a login, a button that is not a link, or a form's result is unknown to this suite
 until someone saves that page, or records the path to it (crawl/recordings/).
 
-Not read: 6 the same page with another query string; 1 files (PDFs, images). Details: crawl/README.md.
+Not read: 5 the same page with another query string; 1 files (PDFs, images). Details: crawl/README.md.
 
 ## Site map
 

@@ -23,7 +23,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assumptions.assumeFalse;
 
 /**
- * Requests each of the 63 URLs the crawl requested (src/test/resources/link-report/links.tsv)
+ * Requests each of the 64 URLs the crawl requested (src/test/resources/link-report/links.tsv)
  * once more by HTTP, and writes the report to target/link-report.md. It fails only on a URL that
  * returned 2xx in the crawl and does not now. A URL that was already broken in the crawl is listed
  * as known, not failed again. No browser is opened for it (WithoutBrowser). It runs first.
@@ -35,7 +35,7 @@ import static org.junit.jupiter.api.Assumptions.assumeFalse;
 class LinkReportTest extends BaseTest implements BaseTest.WithoutBrowser {
 
     @Test
-    @Timeout(value = 315, unit = TimeUnit.SECONDS)
+    @Timeout(value = 320, unit = TimeUnit.SECONDS)
     @DisplayName("Every address the crawl requested answers as it did (target/link-report.md)")
     void linksAnswerAsInTheCrawl() {
         boolean disabled = false;

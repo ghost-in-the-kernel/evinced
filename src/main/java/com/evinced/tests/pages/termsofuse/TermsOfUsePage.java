@@ -99,7 +99,7 @@ public class TermsOfUsePage extends LoadablePage<TermsOfUsePage> implements
      */
     @Override
     protected long crawlSettledMs() {
-        return 300;
+        return 400;
     }
 
     @Override

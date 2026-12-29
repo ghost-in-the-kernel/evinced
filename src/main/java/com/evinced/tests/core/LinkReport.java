@@ -293,7 +293,8 @@ public final class LinkReport {
      * request start from the URL that responded.
      * <p>
      * A link is gone, as the crawl's audit defines it, on 404 or 410, or when its host is not found or refuses the
-     * connection twice. A site that keeps test tools out (401, 403, 429, 999) is never judged, and neither is any
+     * connection twice. A site that keeps test tools out is never judged: it returns 401, 403, 429 or 999, or in the
+     * crawl it opened in a browser alone. Neither is any
      * other error (a server error, or a rejection of the way the link was requested), nor a response that did not
      * come in time or a connection that dropped.
      * When example.com gives no response either, no link without a response is called gone.
@@ -312,7 +313,7 @@ public final class LinkReport {
                 .status == 0;
         List<String> since = new ArrayList<>();
         Rows rows = new Rows("Gone since the crawl", "Broken in the crawl, still listed",
-                "Keeping test tools out (401, 403, 429, 999): not judged",
+                "Keeping test tools out (401, 403, 429, 999, or opening in a browser alone): not judged",
                 "No answer, and example.com gave none either: this computer's network, not judged", "Answering",
                 "Leading further in than the site under test (a private network, this computer): not asked", NOT_GONE,
                         NO_ANSWER);
@@ -334,7 +335,8 @@ public final class LinkReport {
         String notJudged = notJudged(
                 new String[] {"another error than 404 or 410 now, after 2xx in the crawl",
                 "another error than 404 or 410",
-                "keeping test tools out (401, 403, 429, 999)", "no answer while example.com gave none either",
+                "keeping test tools out (401, 403, 429, 999, or opening in a browser alone)",
+                        "no answer while example.com gave none either",
                         "leading further in than the site under test, not asked",
                         "no answer in time, or a dropped connection, twice"},
                 new int[] {afterOk, rows.size(6) - afterOk, rows.size(2), rows.size(3), rows.size(5), rows.size(7)});

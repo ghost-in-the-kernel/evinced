@@ -35,7 +35,7 @@ place after regenerating (a page type renamed, say) goes to `orphaned/` at the t
 - robots.txt: followed.
 - Cookie banner: none found.
 - User-Agent: Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)
-- Not read: 6 the same page with another query string.
+- Not read: 5 the same page with another query string.
 - Not read: 1 files (PDFs, images).
 - **Not read on pages it read: 50 or more** links and controls the browser showed that no reader recorded, each with why. No test covers them; a test that needs one adds it by hand (ai/recipes/add-an-element.md):
   - /videos: `link` `Evinced Café`

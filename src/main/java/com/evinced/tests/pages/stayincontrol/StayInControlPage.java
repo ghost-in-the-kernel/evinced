@@ -100,7 +100,7 @@ public class StayInControlPage extends LoadablePage<StayInControlPage> implement
      */
     @Override
     protected long crawlSettledMs() {
-        return 300;
+        return 200;
     }
 
     @Override

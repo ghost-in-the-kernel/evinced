@@ -100,7 +100,7 @@ public class TechnologyPage extends LoadablePage<TechnologyPage> implements
      */
     @Override
     protected long crawlSettledMs() {
-        return 100;
+        return 300;
     }
 
     @Override

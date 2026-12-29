@@ -100,7 +100,7 @@ public class ProductsDesignAssistantPage extends LoadablePage<ProductsDesignAssi
      */
     @Override
     protected long crawlSettledMs() {
-        return 300;
+        return 200;
     }
 
     @Override

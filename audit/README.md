@@ -2,7 +2,7 @@
 # The audit tests
 
 One test per item the site's audit found (a link, a header, a field, a page), each asking the site again what the audit
-saw: 58 items, in `src/test/java/com/evinced/tests/cases/audit/`, one file a finding code. They are rebuilt from the crawl;
+saw: 57 items, in `src/test/java/com/evinced/tests/cases/audit/`, one file a finding code. They are rebuilt from the crawl;
 a team adds none of its own (its checks are stories). Every suite has them, with its audit as AUDIT.md; a finding that
 only an optional class of the build brings is in the audit and here only when the suite was built with that class.
 
@@ -25,7 +25,7 @@ A run with every item still open passes: the exit code is not the deliverable; t
    (audit/runs/baseline-<stamp>.md). A pass counts as FIXED only for an item this suite has seen open.
 2. After a fix, run them again: the item fails "FIXED: not yet accepted", naming the command.
 3. `node menu/audit.mjs accept` takes every firm item the last run saw FIXED; `node menu/audit.mjs accept <id>` takes one,
-   and is the only way to take a softer one (46 of these items are softer). The item leaves bugs/open/, a line joins bugs/FIXED.md,
+   and is the only way to take a softer one (45 of these items are softer). The item leaves bugs/open/, a line joins bugs/FIXED.md,
    the run is kept in audit/runs/, and audit/STATUS.md is written again. Commit them: the record is a file in git.
 4. `node menu/audit.mjs dismiss <id> --why "..."` marks a false finding or an accepted risk: it leaves the count and stays
    in audit/STATUS.md with who, when and why.
@@ -42,7 +42,7 @@ copy) is refused by accept and baseline unless told (`--other-address`), and rec
 
 ## Findings no test re-checks
 
-- None: every finding of the audit has its items re-checked here.
+- SITE-01: none of its lines is one a test can ask again as the crawl saw it (a request the browser refused, words cut short): read it in the audit
 
 <!-- ==== YOURS (notes): safe to edit; regenerating keeps what is between these lines ==== -->
 <!-- ==== END YOURS (notes) ==== -->
